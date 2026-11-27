@@ -1,0 +1,2082 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
+<xbel version="1.0">
+<!--- highestId :692: for Floccus bookmark sync browser extension -->
+
+<folder id="3">
+  <title>Bookmarks Bar</title>
+  <folder id="18">
+    <title>org</title>
+    <folder id="30">
+      <title>AWS</title>
+      <bookmark href="https://eu-central-1.console.aws.amazon.com/" id="60">
+        <title>AWS home</title>
+      </bookmark>
+      <bookmark href="https://us-east-2.console.aws.amazon.com/console/home?region=us-east-2#" id="61">
+        <title>Console Home | us-east-2</title>
+      </bookmark>
+      <bookmark href="https://us-east-2.console.aws.amazon.com/cloudwatch/home?region=us-east-2#logsV2:log-groups/log-group/iris-api-dev-logs" id="62">
+        <title>IRIS - DEV - logs</title>
+      </bookmark>
+      <bookmark href="https://s3.console.aws.amazon.com/s3/buckets/lion-all-bwl-dev-ec1-alvcloud-audit-logs-014-9e3124ed?region=eu-central-1&amp;bucketType=general&amp;tab=objects" id="63">
+        <title>lion audit logs local</title>
+      </bookmark>
+      <bookmark href="https://s3.console.aws.amazon.com/s3/buckets/local-alvcloud-audit-logs-5bf7f768?region=us-east-2&amp;tab=objects" id="64">
+        <title>local-alvcloud-audit-logs-5bf7f768 - S3 bucket | S3 | Global</title>
+      </bookmark>
+      <bookmark href="https://alveotechnologies.awsapps.com/start#/" id="65">
+        <title>Amazon Web Services (AWS)</title>
+      </bookmark>
+      <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2069430362/Alvcloud" id="66">
+        <title>ALL project instances</title>
+      </bookmark>
+      <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1610514450/0004+-+Switch+between+AWS+Organization+accounts" id="67">
+        <title>Switch between AWS Organization accounts</title>
+      </bookmark>
+      <bookmark href="https://alveotechnologies.awsapps.com/start/#/?tab=accounts" id="68">
+        <title>Accounts | AWS access portal</title>
+      </bookmark>
+    </folder>
+    <folder id="31">
+      <title>Figma</title>
+      <bookmark href="https://www.figma.com/file/7sIdQ8SHqDXk2qg9KU9u9Y/Pathogens-result-codes-%2F-Assay-Statuses-%26-use-cases?type=whiteboard&amp;node-id=0-1" id="69">
+        <title>test scenarios - Pathogens result codes / Assay Statuses &amp; use cases – FigJam</title>
+      </bookmark>
+      <bookmark href="https://www.figma.com/file/7sIdQ8SHqDXk2qg9KU9u9Y/Pathogens-result-codes-%2F-Assay-Statuses-%26-use-cases?type=whiteboard&amp;node-id=318-2616&amp;t=5RNsbI5qKfGGX5LX-0" id="70">
+        <title>Results work flow</title>
+      </bookmark>
+      <bookmark href="https://www.figma.com/file/7sIdQ8SHqDXk2qg9KU9u9Y/Pathogens-result-codes-%2F-Assay-Statuses-%26-use-cases?type=whiteboard&amp;node-id=318-2616" id="71">
+        <title>new pathogen workflow</title>
+      </bookmark>
+      <bookmark href="https://www.figma.com/file/RG0VbXl6rMLPvb9kF4uTas/MDT-1828-Assay-and-Cartridge-decoupling?type=whiteboard&amp;node-id=0-1&amp;t=ygvL1Pq8yR1ztW1G-0" id="72">
+        <title>assay and cart decouple</title>
+      </bookmark>
+      <bookmark href="https://www.figma.com/design/lPDCp1Wg96ejPU5JQNY30u/Result-View-Portal?node-id=7574-480&amp;t=JEBT9gzsRRZjytvN-0" id="73">
+        <title>Result View Portal – Figma</title>
+      </bookmark>
+      <bookmark href="https://www.figma.com/file/c0XsAjGqTPaUpaqT2W9xw9/Ag-app-work-flows-internal-use?type=whiteboard" id="74">
+        <title>Ag app work flow</title>
+      </bookmark>
+      <bookmark href="https://www.figma.com/file/u5u5BEMpB6zeF49PZSQB8k/Lion-work-flow?type=whiteboard&amp;node-id=0-1" id="75">
+        <title>Lion work flow figma</title>
+      </bookmark>
+      <bookmark href="https://www.figma.com/design/176cKWLaYPu0wNdSJQjA3C/Platypus?node-id=0-1&amp;t=3Gp3t2tV0zxlMRIS-1" id="76">
+        <title>Platypus - Figma</title>
+      </bookmark>
+      <bookmark href="https://www.figma.com/board/6GsWfFIqrxdbR90AQoHV6Q/Alveo-Sense-Configurable?node-id=1-668&amp;t=UXF8ZcnGO3cEQI2o-0" id="77">
+        <title>Alveo Sense re-Configurable – FigJam</title>
+      </bookmark>
+      <bookmark href="https://link.excalidraw.com/readonly/weSB4RkYthexlE3OuRZ3" id="78">
+        <title>User registration and verification workflow - Excalidraw+</title>
+      </bookmark>
+      <bookmark href="https://www.figma.com/board/wWMH2j63xtYCGpPQImU9ag/Reconfigurable-Screen?node-id=0-1&amp;t=r9ueKBR8U0KPJwJ6-0" id="148">
+        <title>Reconfigurable Screen – FigJam</title>
+      </bookmark>
+      <bookmark href="https://www.figma.com/board/A81AFpJYHRDfoC7H9T9kZu/feature_cartridge?node-id=0-1&amp;t=CaMHTR5CLpKKkMJE-0" id="149">
+        <title>feature_cartridge – FigJam</title>
+      </bookmark>
+      <bookmark href="https://www.figma.com/board/J5GaWwqCxHPUtYX4DVnKHx/AWS-SNS-SMS-Notification-Integration-for-Assay-Result-API?node-id=0-1" id="150">
+        <title>AWS SNS SMS Notification Integration for Assay Result API – FigJam</title>
+      </bookmark>
+    </folder>
+    <folder id="32">
+      <title>timesheet</title>
+      <bookmark href="https://novatekno.sharepoint.com/:x:/r/sites/NovaTekno/_layouts/15/Doc.aspx?sourcedoc=%7BC324F273-AABC-4BDD-8EEA-658DA721EA14%7D&amp;file=Suraj%20mahamuni%20Revised%20Timesheet1111.xlsx&amp;fromShare=true&amp;action=default&amp;mobileredirect=true" id="79">
+        <title>Suraj mahamuni Revised Timesheet1111.xlsx</title>
+      </bookmark>
+    </folder>
+    <bookmark href="https://alveotechnologies.atlassian.net/jira/dashboards/10420" id="33">
+      <title>DEV Dashboard</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/jira/software/c/projects/MDT/boards/62?assignee=712020%3A0e672f81-2e98-43e0-b8ad-56216e52b3e7" id="34">
+      <title>MDT board</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/jira/software/c/projects/INC/boards/127" id="35">
+      <title>Incidents board</title>
+    </bookmark>
+    <bookmark href="https://bitbucket.org/alveotechnologies/sense-alvcloud/pull-requests/" id="36">
+      <title>sense-alvcloud PR</title>
+    </bookmark>
+    <bookmark href="https://bitbucket.org/alveotechnologies/be.well.resultsportal/pull-requests/" id="37">
+      <title>ResultsPortal - PR</title>
+    </bookmark>
+    <bookmark href="https://bitbucket.org/alveotechnologies/be.well-react-native-mobile/pull-requests/" id="38">
+      <title>be.well React mobile — PRs</title>
+    </bookmark>
+    <bookmark href="https://bitbucket.org/alveotechnologies/iris_api/branches/" id="39">
+      <title>iris branches</title>
+    </bookmark>
+    <bookmark href="https://bitbucket.org/alveotechnologies/alvcloud-single-instance-migration/pull-requests/" id="122">
+      <title>SI migration - PR</title>
+    </bookmark>
+    <bookmark href="https://bitbucket.org/alveotechnologies/alvcloud/branches/" id="123">
+      <title>alvcloud Branches</title>
+    </bookmark>
+    <bookmark href="https://bitbucket.org/alveotechnologies/postman-automation/pull-requests/" id="124">
+      <title>Postman Automation — PRs</title>
+    </bookmark>
+    <bookmark href="https://bitbucket.org/alveotechnologies/bewelltestautomation/pull-requests/" id="125">
+      <title>mobile Automation - PRs</title>
+    </bookmark>
+    <bookmark href="file:///Users/surajmahamuni/Projects/alvcloud-populate-data/tools/qr-code-generator/cartridge-qr-inventory.html" id="126">
+      <title>Cartridge QR &amp; Inventory</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1636696065/Alvcloud+Git+Branching+Strategies+for+CI+CD" id="127">
+      <title>Alvcloud Git Branching Strategies</title>
+    </bookmark>
+    <bookmark href="https://atlanticave.sharepoint.com/:x:/r/sites/SoftwareShareDrive/_layouts/15/Doc.aspx?sourcedoc=%7Bfc4595da-5887-41ba-be22-e6aca0d0e7e2%7D&amp;action=edit&amp;wdenableroaming=1&amp;wdlcid=en-US&amp;wdorigin=DocLib&amp;wdhostclicktime=1763692141026&amp;wdredirectionreason=Force_SingleStepBoot&amp;wdinitialsession=3f387882-a1b1-e322-d99c-519e6f759434&amp;wdrldsc=2&amp;wdrldc=1&amp;wdrldr=ContinueInExcel" id="128">
+      <title>Leave Tracker-2024-25.xlsx</title>
+    </bookmark>
+    <bookmark href="https://atlanticave.sharepoint.com/sites/SoftwareShareDrive/Shared%20Documents/Forms/AllItems.aspx" id="185">
+      <title>Software Share Drive - Documents - All Documents</title>
+    </bookmark>
+    <bookmark href="https://atlanticave.sharepoint.com/:x:/r/sites/SoftwareShareDrive/_layouts/15/Doc.aspx?sourcedoc=%7B5B5C7FB9-2A7E-414B-862C-0B16491E0F87%7D&amp;file=Alveo%20Backlog%20refinement.xlsx&amp;action=default&amp;mobileredirect=true" id="186">
+      <title>Alveo Backlog refinement.xlsx</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1550974979/Platform+environments" id="187">
+      <title>All IMP ENVS - Platform environments - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2913337345/Alveo+sense+API+documentation" id="188">
+      <title>Alveo sense API documentation - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2556231787/Mobile+app+screen+to+API+mapping" id="189">
+      <title>Mobile app screen to API mapping - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2316599319/Single+Instance+Multi-Tenant+Progress+Section." id="190">
+      <title>Single Instance Multi-Tenant Progress</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1706950657/Cloud+Architecture+Design+for+Pinnacle+D-SDD-000001+Rev+A.1+be.well+Cloud+Platform+Software+Architecture+and+Design+Document#API-endpoints-provided-by-the-Cloud-System-Services" id="191">
+      <title>Cloud Architecture &amp; Design for Pinnacle (D-SDD-000001, Rev A.1 be.well™ Cloud Platform Software Architecture and Design Document) - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://bitbucket.org/alveotechnologies/alvcloud/src/develop/" id="224">
+      <title>alveotechnologies / alvcloud — Bitbucket - cloud repo</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1801781497/Collecting+Analyzer+hashes" id="225">
+      <title>Collecting Analyzer hashes - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1610514450/0004+-+Switch+between+AWS+Organization+accounts#AWS-CLI" id="226">
+      <title>0004 - Switch between AWS Organization accounts - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://ci.alvcloud.net/" id="227">
+      <title>Dashboard [Jenkins]</title>
+    </bookmark>
+    <bookmark href="https://www.udemy.com/" id="228">
+      <title>Udemy</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1806008340/Ag+Lion+Solution+Design#Database-Design" id="229">
+      <title>draw.io</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/browse/MDT-2347" id="230">
+      <title>[MDT-2347] Review API design - Alveo Technologies Jira Site</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1772257294/API+to+DB+mapping#POST-/at_home/cartridges/%7Budi%7D/assay_result/" id="240">
+      <title>API to DB mapping - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1852112903/Lion+Cloud+API+differences+between+Pinnacles+and+Cornelious+Lion." id="241">
+      <title>Lion Cloud API differences between Pinnacles and Cornelious/Lion. - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://medium.com/@tarunchhabra/using-sonarlint-with-sonarqube-in-intellij-ide-5128111d1b8d" id="249">
+      <title>Using SonarLint with SonarQube in IntelliJ IDE | by Tarun Chhabra | Medium</title>
+    </bookmark>
+    <bookmark href="https://bitbucket.org/alveotechnologies/alvcloud/pull-requests/new?source=bugfix%2FMDT-2374&amp;event_source=branch_list" id="250">
+      <title>alveotechnologies / alvcloud — Bitbucket</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1875116034/External+Control+Solution+Design" id="251">
+      <title>External Control</title>
+    </bookmark>
+    <bookmark href="https://novatekno.sharepoint.com/_layouts/15/sharepoint.aspx?&amp;login_hint=Suraj.Mahamuni@NovaTekno.onmicrosoft.com" id="252">
+      <title>Novatekno-SharePoint</title>
+    </bookmark>
+    <bookmark href="https://novatekno.sharepoint.com/sites/NovaTekno/_layouts/15/Doc.aspx?sourcedoc={823686c9-5145-4544-af48-23151e62dc94}&amp;action=edit&amp;wd=target%28Planning.one%7C965d33ef-1bde-42f4-87dd-515739c04c1e%2FSMEs%7C39f69b93-c745-4032-84ee-6966243051f5%2F%29&amp;wdorigin=NavigationUrl" id="253">
+      <title>NovaTekno Notebook</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1756135425/Onboarding+checklist" id="254">
+      <title>Onboarding checklist - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://bitbucket.org/alveotechnologies/inventory/src/main/" id="255">
+      <title>inventory</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1756921857/0019+-+How+to+setUp+hashes+through+the+different+Pinnacle+environments" id="265">
+      <title>0019 - How to setUp hashes through the different Pinnacle environments - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="http://127.0.0.1:8000/experment_results/" id="266">
+      <title>Page not found at /experment_results/</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/browse/MDT-1828" id="267">
+      <title>[MDT-1828] [Refinement] Assay and Cartridge decoupling, rework assay creation pattern - Alveo Technologies Jira Site</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1916534798/Iris+Juniper+Alveo.DataStructure+Migration+to+API" id="268">
+      <title>Iris/Juniper - Migration to API.</title>
+    </bookmark>
+    <bookmark href="https://bitbucket.org/alveotechnologies/impact_api/src/develop/" id="269">
+      <title>impact_api — Bitbucket</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1767637049/Iris+and+Juniper+settings" id="270">
+      <title>Iris and Juniper settings - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://www.phind.com/search?cache=hwtum6qzrm7sspf5ti1y1uuz" id="271">
+      <title>Create a 2FA in django rest api, where otp is to be sent to mail. create a required serailizer for the same create api for login and confirming the OTP code</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1999634461/Cornelius+Web+Portal?atlOrigin=eyJpIjoiMzQzODIxZjEtYjU4ZS01MjEwLTNkZDAtYmQ0ODgwZjE1YTBiIiwicCI6ImMifQ" id="272">
+      <title>Cornelius Web Portal - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1706950657/Cloud+Architecture+Design+for+Pinnacle+D-SDD-000001+Rev+A.1+be.well+Cloud+Platform+Software+Architecture+and+Design+Document#ENDPOINT-API-Gateway" id="273">
+      <title>alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1706950657/Cloud+Architecture+Design+for+Pinnacle+D-SDD-000001+Rev+A.1+be.well+Cloud+Platform+Software+Architecture+and+Design+Document#ENDPOINT-API-Gateway</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1852112903/Lion+Cloud+API+differences+between+Pinnacles+and+Cornelious+Lion.#Save-assay-result-endpoint" id="274">
+      <title>Lion Cloud API differences between Pinnacles and Cornelious/Lion. - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1611137047/0005+-+Get+shell+to+ECS+container" id="284">
+      <title>0005 - Get shell to ECS container - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1610514450/0004+-+Switch+between+AWS+Organization+accounts#Organization-AWS-accounts" id="285">
+      <title>0004 - Switch between AWS Organization accounts - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2151186537/Iris+Juniper+Migration+Database+Changes" id="286">
+      <title>IRIS-API&apos;s - Database changes - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2151612421/IRIS+API+Implementation+Details" id="301">
+      <title>IRIS API Implementation Details - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://novatekno.sharepoint.com/:x:/s/NovaTekno/EQIp9vnu4cVJtUTpMvmSd7sBbsAyp5yvGP7LR7GB6SJrlA?e=zf8ZgA&amp;isSPOFile=1&amp;clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI1MC8yNDA5MDEwMTQyMSIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D" id="302">
+      <title>API Iris.xlsx</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2208366641/Cornelius-+Screen+to+API+Mapping" id="303">
+      <title>Cornelius- Screen to API Mapping</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2209611778/Alveo+Pilot+-+Screen+to+API+Mapping" id="304">
+      <title>Alveo Pilot - Screen to API Mapping</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2176614448/Lion+Screen+-+API+Mapping" id="305">
+      <title>Lion Screen - Screen to API Mapping</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2174222338/Requirements+for+Impact" id="306">
+      <title>Requirements for Impact - Confluence</title>
+    </bookmark>
+    <bookmark href="https://www.browserling.com/tools/bcrypt" id="307">
+      <title>Bcrypt Encrypt</title>
+    </bookmark>
+    <bookmark href="https://www.browserling.com/tools/random-hex" id="315">
+      <title>Random Hex Number Generator</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/1636696065/Alvcloud+Git+Branching+Strategies+for+CI+CD#How-to-work-with-feature%2F-or-bugfix%2F-branches" id="316">
+      <title>Alvcloud Git Branching Strategies</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2128412677/IRIS-API+Impact" id="317">
+      <title>IRIS-API (Impact) - ENVs</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2391638049/Architecture+for+AssayConfig+ScreenConfig+SampleType+Management" id="339">
+      <title>Reconfigurable screens - Architecture for AssayConfig &amp; ScreenConfig &amp; SampleType Management - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2410577924/Alveo+Sense+single-instance+and+reconfigurable+screens+features+development+and+release+plan#Reconfigurable-Screens-(RS)" id="340">
+      <title>Alveo Sense single-instance and reconfigurable screens features development and release plan</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2436530178/Implementation+plan+for+User+registration+rate+limiting." id="341">
+      <title>Implementation plan for User registration rate limiting. - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2404745221/Method+for+fixing+issue+related+to+user+verification+MDT-6082+-+DCC-23" id="342">
+      <title>Method for fixing issue related to user verification (MDT-6082) - DCC-23 - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2403434517/Database+migration+changes+for+single+instance" id="343">
+      <title>Database migration changes for single instance - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2405629954/FW+Persistent+Log#Cloud-Implementation" id="344">
+      <title>Analyzer Logs</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/jira/dashboards/10387" id="345">
+      <title>QA - Dashboard</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2480242700/0031+-+AWS+SSO+Configuration+and+Usage+SOP" id="352">
+      <title>AWS SSO Configuration and Usage SOP</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2588508163/Changes+needed+in+Alveo+Sense+1.4.0+October+maintenance+release." id="353">
+      <title>Changes needed in Alveo Sense 1.4.0 October maintenance release. - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/browse/MDT-9611" id="354">
+      <title>[MDT-9611] [Cloud] [RS-SI-Arnold] API Modification - /screen_config_asset API - Alveo Technologies Jira Site</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2330394625/Design+Draft+-+Impacted+Scenarios" id="376">
+      <title>alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2330394625/Design+Draft+-+Impacted+Scenarios</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/issues/?jql=created%20%3E%3D%20-1500d%20AND%20assignee%20in%20%28712020%3A0e672f81-2e98-43e0-b8ad-56216e52b3e7%2C%20712020%3A2808c669-ed97-45a5-99a4-291e5ea09062%29%20AND%20worktype%20in%20%28Story%2C%20Task%2C%20Sub-task%29%20order%20by%20created%20ASC" id="377">
+      <title>Work item search - Alveo Technologies Jira Site</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2404745221/Method+for+fixing+issue+related+to+user+verification+MDT-6082+-+DCC-23#Updated-user-registration-and-verification-workflow" id="378">
+      <title>Method for fixing issue related to user verification (MDT-6082) - DCC-23 - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://bitbucket.org/alveotechnologies/alvcloud-populate-data/src/a282df39e8b4903e34b791b77ae1e0f9dde00427/files/coordinates/?at=sense%2Fmain" id="379">
+      <title>files coordinates — alvcloud-populate-data — Bitbucket</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2766897154/Gantt+Chart+with+Story+Points+Updated+23-Jan-26" id="380">
+      <title>Gantt Chart with Story Points (Updated 23-Jan-26) - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2809921537/Impact+APIs+Documentation" id="381">
+      <title>Impanct APIs Documentation</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/browse/MDT-8041?search_id=e8cd8e31-7fdd-48c6-b0fd-3e7c78f78672&amp;referrer=quick-find" id="382">
+      <title>[MDT-8041] Design solution for caching farms, storing assay results, and syncing offline data behavior - Alveo Technologies Jira Site</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/issues/?jql=issuekey%20in%20%28MDT-6027%2CMDT-5910%2CMDT-5909%2CMDT-5908%2CMDT-5907%2CMDT-6071%2CMDT-6028%2CMDT-6166%2CMDT-6153%2CMDT-5527%2CMDT-5528%2CMDT-6072%2CMDT-6136%2CMDT-6029%2CMDT-6033%2CMDT-6074%2CMDT-6075%2CMDT-6076%2CMDT-6138%2CMDT-6137%2CMDT-6592%2CMDT-6777%2CMDT-7349%2CMDT-7430%2CMDT-6994%2CMDT-7396%2CMDT-7539%2CMDT-7540%2CMDT-7435%2CMDT-7614%2CMDT-7643%2CMDT-6544%2CMDT-7667%2CMDT-7775%2CMDT-7776%2CMDT-7930%2CMDT-7912%2CMDT-7636%2CMDT-8056%2CMDT-7922%2CMDT-7923%2CMDT-7925%2CMDT-7924%2CMDT-7927%2CMDT-7926%2CMDT-8228%2CMDT-8239%2CMDT-7491%2CMDT-7419%2CMDT-6902%2CMDT-8382%2CMDT-6129%2CMDT-8242%2CMDT-8858%2CMDT-8241%2CMDT-9820%2CMDT-9728%2CMDT-10448%2CMDT-9734%2CMDT-9777%2CMDT-9780%2CMDT-8054%2CMDT-7534%2CMDT-8135%2CMDT-8197%2CMDT-7488%2CMDT-9803%2CMDT-9611%2CMDT-9875%2CMDT-9836%2CMDT-10479%2CMDT-1178%2CMDT-11245%2CMDT-11272%2CMDT-11236%2CMDT-11589%2CMDT-11601%2CMDT-11642%2CMDT-7920%2CMDT-11669%29" id="389">
+      <title>1.5.0</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2572124167/Action+Item+Tracker" id="390">
+      <title>Action Item Tracker - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2316599319/Cloud+Single+Instance+Multi-Tenant+API+Changes.#List-of-all-api-in-alvcloud" id="391">
+      <title>[Cloud] Single Instance Multi-Tenant API Changes. - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2745925634/Cloud+API+Automation+-+Candidate+APIs" id="414">
+      <title>Cloud API Automation</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/2963243013/Upcoming+Required+Meetings?focusedMentionId=7ed9c97a-82b6-488e-9a40-2c11f96d688f" id="415">
+      <title>Upcoming Required Meetings - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/browse/MDT-7643" id="416">
+      <title>[MDT-7643] [Cloud] [SI] Cartridge Usage Check Causing Errors in /assay_result/ API - Alveo Technologies Jira Site</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/3099492353/Alveo+Sense+1.9" id="417">
+      <title>Alveo sense 1.9</title>
+    </bookmark>
+    <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/3098312708/Software+Infrastructure+Process+Improvements" id="418">
+      <title>Software Infrastructure &amp; Process Improvements - Alveo Technical Wiki - Confluence</title>
+    </bookmark>
+    <bookmark href="http://localhost:5173/customer-admin" id="419">
+      <title>Alveo Vista - customer admin</title>
+    </bookmark>
+    <bookmark href="https://claude.ai/artifact/2t6ZF8GN1yJr1tyJYfoGbr" id="420">
+      <title>Sense Enterprise Walkthrough</title>
+    </bookmark>
+    <bookmark href="file:///Users/surajmahamuni/Downloads/cartridge-qr-inventory%20(1).html" id="426">
+      <title>Cartridge QR &amp; Inventory</title>
+    </bookmark>
+    <bookmark href="https://www.wgu.edu/" id="427">
+      <title>Western Governors University – Online College</title>
+    </bookmark>
+  </folder>
+  <folder id="19">
+    <title>CODE</title>
+    <bookmark href="http://localhost:63342/sense/build/coverage/index.html?_ijt=u2f6jkbalks0udskrs0738qtk7" id="40">
+      <title>Coverage report</title>
+    </bookmark>
+    <folder id="41">
+      <title>task</title>
+      <folder id="80">
+        <title>fastapi</title>
+        <bookmark href="https://github.com/zhanymkanov/fastapi-best-practices?tab=readme-ov-file#6-follow-the-rest" id="90">
+          <title>zhanymkanov/fastapi-best-practices: FastAPI Best Practices and Conventions we used at our startup</title>
+        </bookmark>
+        <bookmark href="https://github.com/zhanymkanov/fastapi_production_template?tab=readme-ov-file" id="91">
+          <title>zhanymkanov/fastapi_production_template: FastAPI Project Example with Docker, Postgres &amp; Redis</title>
+        </bookmark>
+      </folder>
+      <folder id="81">
+        <title>Learnings</title>
+        <bookmark href="https://swapnoneel.hashnode.dev/making-life-easy-with-python?ref=dailydev" id="92">
+          <title>Python Shorthand Operators</title>
+        </bookmark>
+        <bookmark href="https://medium.com/bitgrit-data-science-publication/forget-pip-install-use-this-instead-754863c58f1e" id="93">
+          <title>Forget `pip install`, Use This Instead | by Benedict Neo | bitgrit Data Science Publication | Mar, 2024 | Medium</title>
+        </bookmark>
+        <bookmark href="https://pybit.es/articles/python-f-string-codes-i-use-every-day/?ref=dailydev" id="94">
+          <title>Python F-String Codes I Use Every Day - Pybites</title>
+        </bookmark>
+        <bookmark href="https://github.com/realpython/python-guide/tree/master" id="95">
+          <title>realpython/python-guide: Python best practices guidebook, written for humans.</title>
+        </bookmark>
+        <bookmark href="https://github.com/realpython/python-guide/tree/master?tab=readme-ov-file" id="96">
+          <title>realpython/python-guide: Python best practices guidebook, written for humans.</title>
+        </bookmark>
+        <bookmark href="https://github.com/TheAlgorithms/Python" id="97">
+          <title>TheAlgorithms/Python: All Algorithms implemented in Python</title>
+        </bookmark>
+        <bookmark href="https://github.com/vinta/awesome-python" id="98">
+          <title>vinta/awesome-python: An opinionated list of awesome Python frameworks, libraries, software and resources.</title>
+        </bookmark>
+        <bookmark href="https://github.com/vinta/awesome-python?tab=readme-ov-file" id="99">
+          <title>vinta/awesome-python: An opinionated list of awesome Python frameworks, libraries, software and resources.</title>
+        </bookmark>
+        <bookmark href="https://www.kdnuggets.com/10-github-repositories-to-master-python?ref=dailydev" id="100">
+          <title>10 GitHub Repositories to Master Python - KDnuggets</title>
+        </bookmark>
+        <bookmark href="https://medium.com/@yaduvanshineelam09/ultimate-python-cheat-sheet-practical-python-for-everyday-tasks-8a33abc0892f" id="101">
+          <title>Ultimate Python Cheat Sheet: Practical Python For Everyday Tasks | by Neelam Yadav | Apr, 2024 | Medium</title>
+        </bookmark>
+        <bookmark href="https://dev.to/aws-builders/deploying-a-full-stack-aws-architecture-using-terraform-ensuring-high-availability-in-aws-5h31?ref=dailydev" id="159">
+          <title>Deploying a Full Stack AWS Architecture Using Terraform: Ensuring High Availability in AWS - DEV Community</title>
+        </bookmark>
+        <bookmark href="https://www.freecodecamp.org/news/build-a-movie-recommendation-system-with-python/?ref=dailydev" id="160">
+          <title>How to Build a Production-Grade Movie Recommender in Python – A Machine Learning Handbook</title>
+        </bookmark>
+        <bookmark href="https://stackoverflow.com/questions/29296757/django-data-migrate-permissions" id="161">
+          <title>IMP - migration - django: data migrate permissions - Stack Overflow</title>
+        </bookmark>
+        <bookmark href="https://github.com/jasonalantolbert/standalorm" id="162">
+          <title>standalorm: Stand alone ORM - just like django.</title>
+        </bookmark>
+        <bookmark href="https://github.com/dancaron/django-orm" id="163">
+          <title>dancaron/Django-ORM: Django-ORM-Standalone Template - Use the power of Django&apos;s database functionality in regular python scripts.</title>
+        </bookmark>
+        <bookmark href="https://gist.github.com/mw3i/b879895272a28d1c789f23ee91555620" id="164">
+          <title>Truly Standalone Django-ORM Wrapper</title>
+        </bookmark>
+        <bookmark href="https://www.pythonmorsels.com/" id="165">
+          <title>Python Morsels: Write better Python code</title>
+        </bookmark>
+        <bookmark href="https://customtkinter.tomschimansky.com/?ref=dailydev" id="166">
+          <title>Official Documentation And Tutorial | CustomTkinter</title>
+        </bookmark>
+        <bookmark href="https://aws.plainenglish.io/docker-basic-cheatsheet-011b8ccf78fc" id="167">
+          <title>Docker Basic CheatSheet. Basic Commands: | by Ashish Singh | AWS in Plain English</title>
+        </bookmark>
+      </folder>
+      <bookmark href="https://novatekno-my.sharepoint.com/:x:/g/personal/suraj_mahamuni_novatekno_onmicrosoft_com/EXIT1CjCZ-BGghWb2oBd2SQBqd32wv0jcHjTtyQ59IPtqA?e=HifdWh" id="82">
+        <title>Task_tracker_gaurav.xlsx</title>
+      </bookmark>
+      <bookmark href="https://cloud.gov/knowledge-base/2023-02-13-Connecting-PostgreSQL-RDS-instance-to-S3/" id="83">
+        <title>cloud.gov - Connecting PostgreSQL RDS instance to S3</title>
+      </bookmark>
+      <bookmark href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PostgreSQL.S3Import.html#USER_PostgreSQL.S3Import.InstallExtension" id="84">
+        <title>Importing data from Amazon S3 into an RDS for PostgreSQL DB instance - Amazon Relational Database Service</title>
+      </bookmark>
+      <bookmark href="https://ci.alvcloud.net/job/alvcloud/job/feature%252FMDT-2026/19/pipeline-graph/" id="85">
+        <title>Graph [alvcloud » feature/MDT-2026 1.3.0.202310291698541783752] [Jenkins]</title>
+      </bookmark>
+      <bookmark href="https://ci.alvcloud.net/job/alvcloud/job/feature%252FMDT-2026/25/testReport/junit/assay.tests.views.test_assays_result_csv_ordering/AssaysResultCSVOrderingTestCase/test_assay_ordering_datetime/" id="86">
+        <title>alvcloud/feature%2FMDT-2026 #25 test - test_assay_ordering_datetime [Jenkins]</title>
+      </bookmark>
+      <bookmark href="https://www.kotak811.com/open-zero-balance-savings-account/account-overview" id="87">
+        <title>Kotak 811 - Account Overview</title>
+      </bookmark>
+      <bookmark href="https://novatekno-my.sharepoint.com/personal/suraj_mahamuni_novatekno_onmicrosoft_com/_layouts/15/stream.aspx?id=%2Fpersonal%2Fsuraj%5Fmahamuni%5Fnovatekno%5Fonmicrosoft%5Fcom%2FDocuments%2FRecordings%2FExternal%20Control%20Discussion%20meet%2D20231228%5F173335%2DMeeting%20Recording%2Emp4&amp;referrer=StreamWebApp%2EWeb&amp;referrerScenario=AddressBarCopied%2Eview&amp;ga=1&amp;mode=Edit" id="88">
+        <title>External Control Discussion meet-20231228_173335-Meeting Recording.mp4</title>
+      </bookmark>
+      <bookmark href="https://stackoverflow.com/questions/22752075/how-can-i-ignore-unknown-enum-values-during-json-deserialization" id="89">
+        <title>c# - How can I ignore unknown enum values during json deserialization? - Stack Overflow</title>
+      </bookmark>
+      <bookmark href="https://www.phind.com/search?cache=ykpmak9f5mywb7wnj67vr8sc" id="151">
+        <title>create a postgres trigger to check the count of rows of certain table. If the count exceeds 30000 then perform something else return the count</title>
+      </bookmark>
+      <bookmark href="https://johndoyle.medium.com/postgresql-trigger-to-s3-685b7d29780b" id="152">
+        <title>PostgreSQL Trigger to S3. Writing queries that automatically… | by JD | Medium</title>
+      </bookmark>
+      <bookmark href="https://github.com/chimpler/postgres-aws-s3" id="153">
+        <title>GitHub - chimpler/postgres-aws-s3: aws_s3 postgres extension to import/export data from/to s3 (compatible with aws_s3 extension on AWS RDS)</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=niIIFL4s-L8" id="154">
+        <title>How to Anonymization and Data Masking for PostgreSQL in Ubuntu 22.04 LTS Server - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=X6fXTsioRl0" id="155">
+        <title>Microservices with Django | Complex Architectures | Scaling Web App | Subdomain Routing | Caching - YouTube</title>
+      </bookmark>
+      <bookmark href="https://awstip.com/automate-data-archival-and-purging-postgresql-f4dd08c6fb6f" id="156">
+        <title>Automate Data Archival and Purging: PostgreSQL | by Harshvijaythakkar | AWS Tip</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/results?search_query=fastapi+with+aws+lambda+using+zappa" id="157">
+        <title>fastapi with aws lambda using zappa - YouTube</title>
+      </bookmark>
+      <bookmark href="https://medium.com/kpmg-uk-engineering/you-should-stop-writing-dockerfiles-today-do-this-instead-3cd8a44cb8b0" id="158">
+        <title>You should stop writing Dockerfiles today — Do this instead | by Akhilesh Mishra | KPMG UK Engineering | Feb, 2024 | Medium</title>
+      </bookmark>
+      <bookmark href="https://aws.plainenglish.io/concept-of-docker-in-detail-b157f029fb3a" id="209">
+        <title>Concept of Docker in Detail. Concept of Docker in detail | by Srija Anaparthy | Feb, 2024 | AWS in Plain English</title>
+      </bookmark>
+      <bookmark href="https://mattermost.com/blog/building-a-crud-fastapi-app-with-sqlalchemy/" id="210">
+        <title>Building a CRUD FastAPI app with SQLAlchemy - Mattermost</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@talhakhalid101/python-tortoise-orm-integration-with-fastapi-c3751d248ce1" id="211">
+        <title>Python Tortoise ORM Integration with FastAPI | by Talha Khaild | Medium</title>
+      </bookmark>
+      <bookmark href="https://www.squash.io/exploring-advanced-querying-and-optimization-in-django-orm/" id="212">
+        <title>Advanced Querying and Optimization in Django ORM</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=YsOYMrBNGq8" id="213">
+        <title>Turn Python BLAZING FAST with these 6 secrets - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.phind.com/search?cache=io62zowgumba2gjkmhuk6dev" id="214">
+        <title>And how to serialize the above in django ninja</title>
+      </bookmark>
+      <bookmark href="https://bitbucket.org/alveotechnologies/alvcloud/pull-requests/401" id="215">
+        <title>alveotechnologies / alvcloud / Pull Request #401: MDT-1828 decouple assay and cartridges — Bitbucket</title>
+      </bookmark>
+      <bookmark href="https://www.phind.com/search?cache=kv43ldpquf451po9bcqrx5im" id="216">
+        <title>What does this code mean from django.contrib.auth.management import create_permissions def add_permissions(apps, schema_editor): apps.models_module = True create_permissions(apps, verbosity=0) apps.models_module = None # rest of code here....</title>
+      </bookmark>
+    </folder>
+    <bookmark href="https://www.text2sql.ai/app?callbackUrl=https%3A%2F%2Fwww.text2sql.ai%2Fapp%2Flogin" id="42">
+      <title></title>
+    </bookmark>
+    <bookmark href="https://github.com/copilot" id="43">
+      <title></title>
+    </bookmark>
+    <bookmark href="https://www.codecademy.com/resources/cheatsheets/all" id="44">
+      <title></title>
+    </bookmark>
+    <bookmark href="https://www.boot.dev/dashboard" id="45">
+      <title></title>
+    </bookmark>
+    <bookmark href="https://learn-anything.xyz/" id="46">
+      <title></title>
+    </bookmark>
+    <bookmark href="https://notegpt.io/ai-diagram-generator" id="47">
+      <title></title>
+    </bookmark>
+    <bookmark href="https://notebooklm.google.com/" id="48">
+      <title></title>
+    </bookmark>
+    <bookmark href="https://chat.inceptionlabs.ai/" id="49">
+      <title></title>
+    </bookmark>
+    <bookmark href="https://www.text-utils.com/json-formatter/" id="129">
+      <title></title>
+    </bookmark>
+    <bookmark href="https://jsonbeautifier.org/" id="130">
+      <title></title>
+    </bookmark>
+    <bookmark href="https://www.codeconvert.ai/csharp-to-python-converter" id="131">
+      <title></title>
+    </bookmark>
+    <bookmark href="http://localhost:8000/admin/login/?next=/admin/" id="132">
+      <title>admin</title>
+    </bookmark>
+    <bookmark href="https://www.cdrf.co/" id="133">
+      <title>cdrf</title>
+    </bookmark>
+    <bookmark href="https://www.lipsum.com/" id="134">
+      <title>Lorem Ipsum - All the facts - Lipsum generator</title>
+    </bookmark>
+    <bookmark href="https://welib.org/" id="135">
+      <title>WeLib - 43 million books, 98 million articles. All free. All yours.</title>
+    </bookmark>
+    <bookmark href="https://algomap.io/list" id="136">
+      <title>AlgoMap - Free DSA Roadmap - All List</title>
+    </bookmark>
+    <bookmark href="https://www.django-rest-framework.org/tutorial/quickstart/" id="137">
+      <title>Quickstart - Django REST framework</title>
+    </bookmark>
+    <bookmark href="https://books.agiliq.com/projects/django-orm-cookbook/en/latest/" id="192">
+      <title>Django ORM Cookbook — Django ORM Cookbook 2.0 documentation</title>
+    </bookmark>
+    <bookmark href="https://libgen.is/" id="193">
+      <title>Library Genesis</title>
+    </bookmark>
+    <bookmark href="https://readmedium.com/" id="194">
+      <title>readmedium - Medium alternative for free</title>
+    </bookmark>
+    <bookmark href="https://web.postman.co/workspace/My-Workspace~983a51d3-7087-4a93-8024-db344996f907/collection/30043463-87dc225e-f0e9-456e-98f6-1ea9d64ab989?action_performed=login&amp;action_performed=login&amp;action_performed=login&amp;ref_key=d06a7d1a3abef3002a030240" id="195">
+      <title>Postman</title>
+    </bookmark>
+    <bookmark href="https://huggingface.co/?trending=model" id="196">
+      <title>HHugging Face – trending model</title>
+    </bookmark>
+    <bookmark href="https://bard.google.com/chat" id="197">
+      <title>Bard</title>
+    </bookmark>
+    <bookmark href="https://claude.ai/new" id="198">
+      <title></title>
+    </bookmark>
+    <bookmark href="https://arena.ai/text/direct" id="199">
+      <title></title>
+    </bookmark>
+    <bookmark href="https://www.phind.com/search?cache=oo77v9i2wi38q4vtiiy3mwsq" id="200">
+      <title>m</title>
+    </bookmark>
+    <bookmark href="https://scipython.com/book/chapter-2-the-core-python-language-i/additional-problems/converting-decimal-degrees-to-deg-min-sec/" id="231">
+      <title>Converting decimal degrees to deg, min, sec</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/watch?v=fbIFdWj8PsY" id="232">
+      <title>Swagger API documentation with Django REST Framework - YouTube</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/watch?v=XBxssKYf5G0" id="233">
+      <title>Django DRF Project | API Documentation with Swagger UI | 18 - YouTube</title>
+    </bookmark>
+    <bookmark href="https://stackoverflow.com/questions/39739045/how-to-measure-the-time-profile-of-each-django-test" id="234">
+      <title>unit testing - How to measure the time profile of each django test? - Stack Overflow</title>
+    </bookmark>
+    <bookmark href="https://www.commandprompt.com/education/how-to-backup-and-restore-postgresql-databases-using-pgadmin/" id="235">
+      <title>How to Backup and Restore PostgreSQL Databases Using pgAdmin - CommandPrompt Inc.</title>
+    </bookmark>
+    <bookmark href="https://akpolatcem.medium.com/django-middleware-use-cases-b5217d005f2b" id="236">
+      <title>A Comprehensive Django Middleware Usage: Taking Control in Request &amp; Response | by cem akpolat | Oct, 2023 | Medium</title>
+    </bookmark>
+    <bookmark href="https://debezium.io/blog/2019/10/01/audit-logs-with-change-data-capture-and-stream-processing/" id="237">
+      <title>Building Audit Logs with Change Data Capture and Stream Processing</title>
+    </bookmark>
+    <bookmark href="https://www.phind.com/search?cache=mkgx6rtv4u0kgakgpfso3whg" id="238">
+      <title>how to take database backup to AWS s3 bucket using django rest api every 90 dsays</title>
+    </bookmark>
+    <bookmark href="https://www.phind.com/search?cache=xwxw4h2y3wl4burzusx1v4bj" id="239">
+      <title>In django rest api need to validate all the apis have certain headers</title>
+    </bookmark>
+    <bookmark href="https://www.privategpt.io/" id="256">
+      <title>PrivateGPT</title>
+    </bookmark>
+    <bookmark href="https://realpython.com/asynchronous-tasks-with-django-and-celery/" id="257">
+      <title>Asynchronous Tasks With Django and Celery – Real Python</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/playlist?list=PL7yh-TELLS1HgoWUfxGzoaa7PEJ2Q-RfC" id="258">
+      <title>Algorithms &amp; Data Structures - YouTube</title>
+    </bookmark>
+    <bookmark href="https://apipheny.io/free-api/" id="259">
+      <title>Free API - Huge List of Public APIs For Testing [No Key] - Apipheny</title>
+    </bookmark>
+    <bookmark href="https://dev.to/vaddimart/deploy-django-app-on-aws-lambda-using-serverless-part-1-1i90" id="260">
+      <title>Deploying a Django project on AWS Lambda using Serverless (Part 1) - DEV Community</title>
+    </bookmark>
+    <bookmark href="https://github.com/em1208/adrf" id="261">
+      <title>em1208/adrf: Async support for Django REST framework</title>
+    </bookmark>
+    <bookmark href="https://aws.plainenglish.io/docker-basics-understanding-key-components-b71c4bb94dd2" id="262">
+      <title>Docker Basics: Understanding Key Components | by Ajay Verma | Apr, 2024 | AWS in Plain English</title>
+    </bookmark>
+    <bookmark href="https://testdriven.io/blog/dockerizing-django-with-postgres-gunicorn-and-nginx/" id="263">
+      <title>Dockerizing Django with Postgres, Gunicorn, and Nginx | TestDriven.io</title>
+    </bookmark>
+    <bookmark href="https://github.com/wsvincent/awesome-django?tab=readme-ov-file" id="264">
+      <title>wsvincent/awesome-django: A curated list of awesome things related to Django</title>
+    </bookmark>
+    <folder id="275">
+      <title>dev links</title>
+      <bookmark href="https://nedbatchelder.com/blog/202405/one_way_to_fix_python_circular_imports.html?ref=dailydev" id="287">
+        <title>One way to fix Python circular imports | Ned Batchelder</title>
+      </bookmark>
+      <bookmark href="https://medium.com/javarevisited/top-6-system-design-interview-courses-from-udemy-to-join-in-2024-ef8ddfe86dde" id="288">
+        <title>Top 6 System Design Interview Courses in 2024 — Best of Lot | by javinpaul | Javarevisited | May, 2024 | Medium</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@wanisha2013/is-python-object-oriented-or-a-functional-programming-language-a46863091506" id="289">
+        <title>Is Python Object Oriented or a Functional Programming Language? | by Anisha Wadhwani | May, 2024 | Medium</title>
+      </bookmark>
+      <bookmark href="https://dev.to/ezekiel_77/rest-api-design-rules-2c4j?ref=dailydev" id="290">
+        <title>REST API Design Rules - DEV Community</title>
+      </bookmark>
+      <bookmark href="https://realpython.com/courses/efficient-iterations-iterators-iterables/?ref=dailydev" id="291">
+        <title>Efficient Iterations With Python Iterators and Iterables – Real Python</title>
+      </bookmark>
+      <bookmark href="https://github.com/TheAlgorithms?ref=dailydev" id="292">
+        <title>The Algorithms</title>
+      </bookmark>
+      <bookmark href="https://www.pythonmorsels.com/cli-tools/?ref=dailydev" id="293">
+        <title>Python&apos;s many command-line utilities - Python Morsels</title>
+      </bookmark>
+      <bookmark href="https://theserverlessedge.com/become-an-awesome-software-architect-with-these-12-books/?ref=dailydev" id="294">
+        <title>Become an awesome Software Architect with these books</title>
+      </bookmark>
+      <bookmark href="https://realpython.com/courses/interfaces-object-oriented-design-principles/?ref=dailydev" id="295">
+        <title>Python Interfaces: Object-Oriented Design Principles – Real Python</title>
+      </bookmark>
+      <bookmark href="https://github.blog/2024-06-10-top-12-git-commands-every-developer-must-know/?ref=dailydev" id="296">
+        <title>Top 12 Git commands every developer must know - The GitHub Blog</title>
+      </bookmark>
+      <bookmark href="https://blog.det.life/roadmap-to-learn-data-engineering-how-i-would-start-again-02b115d8cebe" id="318">
+        <title>Roadmap to Learn Data Engineering: How I Would Start Again | by Wei Chun | Jun, 2024 | Data Engineer Things</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@akinnurun.samuel/writing-a-microservice-using-node-js-14ce992c2003" id="319">
+        <title>Writing A Microservice Using Node.js | by Akinnurun Samuel | Medium</title>
+      </bookmark>
+      <bookmark href="https://dev.to/rolfstreefkerk/how-to-deploy-your-own-website-on-aws-1l05?ref=dailydev" id="320">
+        <title>How to deploy your own website on AWS - DEV Community</title>
+      </bookmark>
+      <bookmark href="https://earthly.dev/blog/python-uv/?ref=dailydev" id="321">
+        <title>How to Create a Python Virtual Environment with uv - Earthly Blog</title>
+      </bookmark>
+      <bookmark href="https://peateasea.de/basic-python-project-setup/?ref=dailydev" id="322">
+        <title>Basic Python project setup - P.T.C.</title>
+      </bookmark>
+      <bookmark href="https://www.freecodecamp.org/news/pass-the-github-actions-certification-exam/?ref=dailydev" id="323">
+        <title>Pass the GitHub Actions Certification Exam</title>
+      </bookmark>
+      <bookmark href="https://fastht.ml/?ref=dailydev" id="324">
+        <title>FastHTML - Modern web applications in pure Python</title>
+      </bookmark>
+      <bookmark href="https://dev.to/mauroaccorinti/speed-learning-for-frontend-developers-1knk?ref=dailydev" id="325">
+        <title>How to learn 1000000000% faster 🏃‍♂️‍➡️ - DEV Community</title>
+      </bookmark>
+      <bookmark href="https://stackoverflow.com/questions/60119437/how-to-solve-pycharm-error-with-docker-cant-open-file-path-to-file-py-errn" id="326">
+        <title>python - How to solve PyCharm error with docker &quot;can&apos;t open file &apos;path/to/file.py&apos;: [Errno 2] No such file or directory&quot;? - Stack Overflow</title>
+      </bookmark>
+      <bookmark href="https://agileabstractions.com/python-knowledge-share-videos/?ref=dailydev" id="327">
+        <title>Python Knowledge Sharing Videos Online – Agile Abstractions: Michael Foord – Python Training, Contracting and Consulting. Automated testing specialist.</title>
+      </bookmark>
+      <bookmark href="https://last9.io/blog/django-logging/?ref=dailydev" id="355">
+        <title>Django Logging: Everything You Need to Know | Last9</title>
+      </bookmark>
+      <bookmark href="https://newsletter.techworld-with-milan.com/p/how-to-learn-api?ref=dailydev" id="356">
+        <title>How to learn API? - by Dr Milan Milanović</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=rLyYb7BFgQI" id="357">
+        <title>Learn Python OOP in under 20 Minutes - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=E0Hmnixke2g&amp;ref=dailydev" id="358">
+        <title>youtube.com/watch?v=E0Hmnixke2g&amp;ref=dailydev</title>
+      </bookmark>
+      <bookmark href="https://medium.com/javarevisited/top-30-free-udemy-courses-to-learn-python-in-2024-78de84badbc6" id="359">
+        <title>Top 30 Free Udemy Courses to Learn Python in 2024 | by javinpaul | Javarevisited | Medium</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=wNiMoNiQQJg" id="360">
+        <title>Python Design Patterns Tutorial for Beginners 2022 - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/playlist?list=PLKWUX7aMnlEJzRvCXnwFEdk_WJDNjMDOo" id="361">
+        <title>Design Patterns in Python - YouTube</title>
+      </bookmark>
+      <bookmark href="https://dev.to/idsulik/dockerfile-best-practices-how-to-create-efficient-containers-4p8o?ref=dailydev" id="362">
+        <title>Dockerfile Best Practices: How to Create Efficient Containers - DEV Community</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=BO6LjtEOGZw&amp;ref=dailydev" id="363">
+        <title>youtube.com/watch?v=BO6LjtEOGZw&amp;ref=dailydev</title>
+      </bookmark>
+      <bookmark href="https://memgraph.com/blog/data-structures-cheat-sheet?ref=dailydev" id="364">
+        <title>Data Structures Cheat Sheet</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=51r3zPOun5g" id="392">
+        <title>The BEST Project Idea to Learn AWS - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=ADXNcv6KbMQ" id="393">
+        <title>How I Mastered Data Structures and Algorithms in 8 Weeks - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.docker.com/blog/docker-for-web-developers/?ref=dailydev" id="394">
+        <title>Docker for Web Developers: Starting with the Basics | Docker</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=g2iYstvBm7U" id="395">
+        <title>Jungle (2017) Film Explained in English | Movie Recap - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.developing.dev/p/28-year-old-staff-engineer-google?ref=dailydev" id="396">
+        <title>28 Year Old Staff Engineer @ Google - by Ryan Peterman</title>
+      </bookmark>
+      <bookmark href="https://api.daily.dev/r/xY8rraPOT" id="397">
+        <title>api.daily.dev/r/xY8rraPOT</title>
+      </bookmark>
+      <bookmark href="https://adamj.eu/tech/2024/09/04/django-microsoft-teams-bot/?ref=dailydev" id="398">
+        <title>Django: build a Microsoft Teams bot - Adam Johnson</title>
+      </bookmark>
+      <bookmark href="https://dev.to/keshav___dev/docker-cheat-sheet-for-beginners-18mo?ref=dailydev" id="399">
+        <title>Docker Cheat-sheet for beginners 🐳 - DEV Community</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=yVl_G-F7m8c" id="400">
+        <title>Python Projects for Beginners – Master Problem-Solving! 🚀 - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=oVfw8Oj-uH8" id="401">
+        <title>Complete Backend Software Engineer Mind Map - Everything You Need to Know (2 HOURS!) - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/playlist?list=PL_c9BZzLwBRLSs6x50D5WIH76VCUxJs9E" id="428">
+        <title>System Design - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/results?search_query=fast+api+with+django+orm" id="429">
+        <title>fast api with django orm - YouTube</title>
+      </bookmark>
+      <bookmark href="https://hynek.me/articles/docker-uv/?ref=dailydev" id="430">
+        <title>Production-ready Python Docker Containers with uv</title>
+      </bookmark>
+      <bookmark href="https://github.com/Ayushparikh-code/Web-dev-mini-projects" id="431">
+        <title>GitHub - Ayushparikh-code/Web-dev-mini-projects: The repository contains the list of awesome✨ &amp; cool web development beginner-friendly✌️ projects!</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=BV03sQ0srcU" id="432">
+        <title>Kaggle Data Science Competition Course – Solve Three Challenges Step-by-Step - YouTube</title>
+      </bookmark>
+      <bookmark href="https://uiverse.io/elements?ref=dailydev" id="433">
+        <title>5569 UI elements: CSS &amp; Tailwind</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=3qGxVYJF3IU" id="434">
+        <title>Building Real-time Apps with Go | Azim Pulat - YouTube</title>
+      </bookmark>
+      <bookmark href="https://machinelearningmastery.com/10-python-one-liners-that-will-boost-your-data-science-workflow/?ref=dailydev" id="435">
+        <title>10 Python One-Liners That Will Boost Your Data Science Workflow - MachineLearningMastery.com</title>
+      </bookmark>
+      <bookmark href="https://levelup.gitconnected.com/api-design-101-from-basics-to-best-practices-a0261cdf8886?gi=9047e5e97054&amp;ref=dailydev" id="436">
+        <title>API Design 101: From Basics to Best Practices | by Hayk Simonyan | Level Up Coding</title>
+      </bookmark>
+      <bookmark href="https://api.daily.dev/r/sSEgDJOZe" id="437">
+        <title>api.daily.dev/r/sSEgDJOZe</title>
+      </bookmark>
+      <bookmark href="https://www.linkedin.com/pulse/ace-your-next-react-interview-essential-questions-expert-gupta-td82c/?ref=dailydev" id="448">
+        <title>Top Web Developer Interview Questions and Answers for React</title>
+      </bookmark>
+      <bookmark href="https://appwrite.io/blog/post/10-git-commands-you-should-start-using?ref=dailydev" id="449">
+        <title>10 new Git commands you should start using today - Blog - Appwrite</title>
+      </bookmark>
+      <bookmark href="https://thetshaped.dev/p/3-software-development-principles?ref=dailydev" id="450">
+        <title>3 software development principles I wish I knew earlier in my career</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=OTNe0eV8418" id="451">
+        <title>How to Solve ANY LeetCode Problem (Step-by-Step) - YouTube</title>
+      </bookmark>
+      <bookmark href="https://github.com/drmacsika/fastapi-django-combo" id="452">
+        <title>GitHub - drmacsika/fastapi-django-combo: Combine the power of FastAPI and Django to build a production-ready application capable of utilizing all of the best features of both worlds.</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=7jtzjovKQ8A" id="453">
+        <title>Performance tips by the FastAPI Expert — Marcelo Trylesinski - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=qcTGppyu1nw" id="454">
+        <title>Faster Django Queries With Materialized Views - YouTube</title>
+      </bookmark>
+      <bookmark href="https://medium.com/pythoniq/master-asyncio-in-python-a-comprehensive-step-by-step-guide-4fc2cfa49925" id="455">
+        <title>Master asyncio in Python: A Comprehensive Step-by-Step Guide | by Arun Suresh Kumar | PythonIQ | Medium</title>
+      </bookmark>
+      <bookmark href="https://www.google.com/search?q=master+async+in+python&amp;oq=master+async+in+python&amp;gs_lcrp=EgRlZGdlKgYIABBFGDkyBggAEEUYOTIHCAEQIRifBTIHCAIQIRifBTIHCAMQIRifBTIHCAQQIRifBTIHCAUQIRifBTIHCAYQIRifBTIHCAcQIRifBTIHCAgQIRifBdIBCDkzOTFqMGoxqAIAsAIA&amp;sourceid=chrome&amp;ie=UTF-8" id="456">
+        <title>master async in python - Google Search</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=itwco8_yV2k" id="457">
+        <title>The 7 Levels of Programming - YouTube</title>
+      </bookmark>
+      <bookmark href="https://pyimagesearch.com/2024/11/04/enhancing-github-actions-ci-for-fastapi-build-test-and-publish/?ref=dailydev" id="468">
+        <title>Enhancing GitHub Actions CI for FastAPI: Build, Test, and Publish - PyImageSearch</title>
+      </bookmark>
+      <bookmark href="https://api.daily.dev/r/5NlNXQTSy" id="469">
+        <title>api.daily.dev/r/5NlNXQTSy</title>
+      </bookmark>
+      <bookmark href="https://realpython.com/structural-pattern-matching/?ref=dailydev" id="470">
+        <title>Structural Pattern Matching in Python – Real Python</title>
+      </bookmark>
+      <bookmark href="https://dev.to/somadevtoo/8-system-design-couress-to-learn-distributed-system-architecture-2025-4j81?ref=dailydev" id="471">
+        <title>8 System Design Courses to learn Distributed System Architecture (2025) - DEV Community</title>
+      </bookmark>
+      <bookmark href="https://justadudewhohacks.github.io/face-api.js/docs/index.html?ref=dailydev" id="472">
+        <title>face-api.js</title>
+      </bookmark>
+      <bookmark href="https://github.com/Raekkeri/django-requestlogs" id="473">
+        <title>GitHub - Raekkeri/django-requestlogs: django-requestlogs is a package providing middleware and other helpers for audit logging.</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=0oyDqO8PjIg" id="474">
+        <title>AI Foundations Course – Python, Machine Learning, Deep Learning, Data Science - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=hwwxGE7yJiM" id="475">
+        <title>Grokking Big-O, Algorithms, and Data Structures | anthonydmays.com - YouTube</title>
+      </bookmark>
+      <bookmark href="https://levelup.gitconnected.com/stop-using-docker-desktop-faster-alternative-nobody-uses-d36a64af09a6" id="476">
+        <title>STOP using Docker Desktop: Faster Alternative Nobody Uses | by Hayk Simonyan | Level Up Coding</title>
+      </bookmark>
+      <bookmark href="https://www.linkedin.com/pulse/how-become-good-backend-engineer-fundamentals-hussein-nasser-9lxmc/?ref=dailydev" id="477">
+        <title>How to Become a Good Backend Engineer (Fundamentals)</title>
+      </bookmark>
+      <bookmark href="https://infosecwriteups.com/packet-sniffing-with-python-a-beginners-guide-7d4e749d80a3" id="488">
+        <title>Packet Sniffing with Python: A Beginner’s Guide | by GMM | InfoSec Write-ups</title>
+      </bookmark>
+      <bookmark href="https://python.plainenglish.io/beyond-if-else-advanced-python-control-flow-026d38536248" id="489">
+        <title>Beyond If/Else: Advanced Python Control Flow | Python in Plain English</title>
+      </bookmark>
+      <bookmark href="https://coderwall.com/p/mvsoyg/django-dumpdata-and-loaddata" id="490">
+        <title>Django dumpdata and loaddata (Example)</title>
+      </bookmark>
+      <bookmark href="https://toggl.com/blog/developer-methods-infographic?ref=dailydev" id="491">
+        <title>Software Development Explained With Cars</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=t779DVjCKCs" id="492">
+        <title>Docker Image BEST Practices - From 1.2GB to 10MB - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.pulumi.com/blog/python-for-devops/?ref=dailydev" id="493">
+        <title>Python for DevOps | Pulumi Blog</title>
+      </bookmark>
+      <bookmark href="https://api.daily.dev/r/WVsqGAUHF" id="494">
+        <title></title>
+      </bookmark>
+      <bookmark href="https://realpython.com/github-actions-python/?ref=dailydev" id="495">
+        <title>Continuous Integration and Deployment for Python With GitHub Actions – Real Python</title>
+      </bookmark>
+      <bookmark href="https://python.plainenglish.io/50-python-shortcuts-only-advanced-developers-know-1474a4bf0094" id="496">
+        <title>50 Python Shortcuts Every Python Beginner Should Know | by Kiran Maan | Jan, 2025 | Python in Plain English</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=QvN28VP22AI" id="497">
+        <title>2024 Pygame Projects - YouTube</title>
+      </bookmark>
+      <bookmark href="https://realpython.com/courses/programming-sockets/?ref=dailydev" id="508">
+        <title>Programming Sockets in Python – Real Python</title>
+      </bookmark>
+      <bookmark href="https://www.pythonshow.com/p/51-dead-simple-python-with-jason?ref=dailydev" id="509">
+        <title>51 - Dead Simple Python with Jason McDonald</title>
+      </bookmark>
+      <bookmark href="https://www.codecast.io/courses/112-complete-python-data-science-course-for-absolute-beginners?code=FREE2024&amp;ref=dailydev" id="510">
+        <title>Complete Python &amp; Data Science Course for Absolute Beginners | CodeCast</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=Ndvm7Ge4pic" id="511">
+        <title>Data Structures and Algorithms Crash Course - YouTube</title>
+      </bookmark>
+      <bookmark href="https://realpython.com/courses/handling-preventing-errors-lbyl-eafp/?ref=dailydev" id="512">
+        <title>Handling or Preventing Errors in Python: LBYL vs EAFP – Real Python</title>
+      </bookmark>
+      <bookmark href="https://dev.to/bonaogeto/the-complete-2024-guide-to-data-structures-and-algorithms-118b?ref=dailydev" id="513">
+        <title>The Complete [2024] Guide to Data Structures and Algorithms - DEV Community</title>
+      </bookmark>
+      <bookmark href="https://newsletter.techworld-with-milan.com/p/what-is-cicd-pipeline?ref=dailydev" id="514">
+        <title>What is CI/CD Pipeline ? - by Dr Milan Milanović</title>
+      </bookmark>
+      <bookmark href="https://crawlee.dev/blog/scrape-google-maps?ref=dailydev" id="515">
+        <title>How to scrape Google Maps data using Python | Crawlee · Build reliable crawlers. Fast.</title>
+      </bookmark>
+      <bookmark href="https://medium.com/django-unleashed/django-rest-framework-serialization-deeper-look-part-1-cf40108f9deb" id="516">
+        <title>Django REST framework: Serialization: Deeper Look. Part 1 | by Samandar Komilov | Django Unleashed | Medium</title>
+      </bookmark>
+      <bookmark href="https://www.freecodecamp.org/news/learn-elasticsearch-with-a-comprehensive-beginner-friendly-course/?ref=dailydev" id="517">
+        <title>Learn Elasticsearch with a Comprehensive Beginner-Friendly Course</title>
+      </bookmark>
+      <bookmark href="https://dev.to/alvbarros/learn-big-o-notation-once-and-for-all-hm9?ref=dailydev" id="521">
+        <title>Learn Big O Notation once and for all - DEV Community</title>
+      </bookmark>
+      <bookmark href="https://www.freecodecamp.org/news/how-to-build-your-first-saas/?ref=dailydev" id="522">
+        <title>The SaaS Handbook – How to Build Your First Software-as-a-Service Product Step-By-Step</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=geQzB6uLIFQ" id="523">
+        <title>Dockerize a Python App - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.docker.com/blog/docker-and-jenkins-build-robust-ci-cd-pipelines/?ref=dailydev" id="524">
+        <title>Mastering Docker and Jenkins: Build Robust CI/CD Pipelines Efficiently | Docker</title>
+      </bookmark>
+      <bookmark href="https://testdriven.io/blog/drf-serializers/#serializer-save" id="525">
+        <title>Effectively Using Django REST Framework Serializers | TestDriven.io</title>
+      </bookmark>
+      <bookmark href="https://iteo.medium.com/audoma-automatic-documentation-maker-3f58c4cd48c8" id="526">
+        <title>Audoma — automatic documentation maker | by iteo | Medium</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=p09yRj47kNM&amp;ref=dailydev" id="527">
+        <title>Google&apos;s 9 Hour AI Prompt Engineering Course In 20 Minutes - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=p09yRj47kNM" id="528">
+        <title>Google&apos;s 9 Hour AI Prompt Engineering Course In 20 Minutes - YouTube</title>
+      </bookmark>
+      <bookmark href="https://tigerabrodi.blog/rest-api-design-best-practices?ref=dailydev" id="529">
+        <title>REST API Design Best Practices</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=7ARBJQn6QkM" id="530">
+        <title>NVIDIA CEO Jensen Huang&apos;s Vision for Your Future - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.infoworld.com/article/3628818/write-python-like-its-2025.html?ref=dailydev" id="531">
+        <title>Write Python like it’s 2025 | InfoWorld</title>
+      </bookmark>
+      <bookmark href="https://api.daily.dev/r/Au8C1mJvv" id="532">
+        <title>api.daily.dev/r/Au8C1mJvv</title>
+      </bookmark>
+      <bookmark href="https://www.docker.com/blog/how-to-dockerize-django-app/?ref=dailydev" id="533">
+        <title>Dockerize a Django App: Step-by-Step Guide for Beginners | Docker</title>
+      </bookmark>
+      <bookmark href="https://www.freecodecamp.org/news/the-clean-code-handbook/?ref=dailydev" id="534">
+        <title>The Clean Code Handbook: How to Write Better Code for Agile Software Development</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=WlLgysXJ0Ec" id="535">
+        <title>Data Science Full Course - Complete Data Science Course | Data Science Full Course For Beginners IBM - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=iLRZi0Gu8Go" id="536">
+        <title>Python Object Oriented Programming (OOP) - Full Course for Beginners - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=zEmMRDFjSuQ" id="537">
+        <title>Why is it hard to hire Django developers? - YouTube</title>
+      </bookmark>
+      <bookmark href="https://leapcell.io/blog/mastering-python-async-io-fastapi?ref=dailydev" id="538">
+        <title>Mastering Python Async IO with FastAPI | Leapcell</title>
+      </bookmark>
+      <bookmark href="https://www.lambdatest.com/blog/python-asyncio/?ref=dailydev" id="539">
+        <title>Python Asyncio Tutorial: A Complete Guide | LambdaTest</title>
+      </bookmark>
+      <bookmark href="https://peachweb.io/?ref=dailydev" id="540">
+        <title>PeachWeb | Next-Gen 3D Website Builder</title>
+      </bookmark>
+      <bookmark href="https://www.freecodecamp.org/news/learn-to-use-github-actions-step-by-step-guide/?ref=dailydev" id="541">
+        <title>Learn to Use GitHub Actions: a Step-by-Step Guide</title>
+      </bookmark>
+      <bookmark href="https://thetshaped.dev/p/lifelong-learning-88-plus-resources-i-do-not-regret-as-senior-software-engineer?ref=dailydev" id="542">
+        <title>Lifelong Learning: 88+ Resources I Don&apos;t Regret as a Senior Software Engineer</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=QlbyGPVaRSE" id="543">
+        <title>22 Machine Learning Projects That Will Make You A God At Data Science - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=qDiUSS3T3So" id="544">
+        <title>SQL Tutorial - All 38 Concepts You Need To Know - YouTube</title>
+      </bookmark>
+      <bookmark href="https://circleci.com/blog/ci-cd-for-python-django-development/?ref=dailydev" id="545">
+        <title>circleci.com/blog/ci-cd-for-python-django-development/?ref=dailydev</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?app=desktop&amp;v=tsbCSkvHhMo&amp;ref=dailydev" id="546">
+        <title>Quantum Computing Course – Math and Theory for Beginners - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=LmmyAOkajVM" id="547">
+        <title>The Greatest Mathematician Who Ever Lived - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=HT4Tpv1xHJA" id="548">
+        <title>How I Build Profitable Mobile Apps SOLO (for beginners, with ai, all my secrets) - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=7kf1SACqlRw" id="549">
+        <title>I was bad at Data Structures and Algorithms. Then I did this. - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=jc285TeGKAE" id="550">
+        <title>I spent 1000+ hours on System Design, so you don&apos;t have to. - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.freecodecamp.org/news/learn-api-fundamentals-and-architecture/?ref=dailydev" id="551">
+        <title>Learn API Fundamentals and Architecture – A Beginner-Friendly Guide</title>
+      </bookmark>
+      <bookmark href="https://www.freecodecamp.org/" id="552">
+        <title>Learn to Code — For Free — Coding Courses for Busy People</title>
+      </bookmark>
+      <bookmark href="https://app.daily.dev/posts/do-you-store-the-jwt-in-localstorage-sessionstorage-cookies-then-this-post-is-for-you-2yol7r91m" id="553">
+        <title>(1) Do you store the JWT in localStorage, sessionStorage, Cookies? then this post is for you | daily.dev</title>
+      </bookmark>
+      <bookmark href="https://www.permit.io/blog/django-authorization-an-implementation-guide?ref=dailydev" id="554">
+        <title>Django Authorization: An Implementation Guide</title>
+      </bookmark>
+      <bookmark href="https://github.com/dancaron/Django-ORM?tab=readme-ov-file" id="555">
+        <title>GitHub - dancaron/Django-ORM: Django-ORM-Standalone Template - Use the power of Django&apos;s database functionality in regular python scripts.</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=mMzwOZQJIcE" id="556">
+        <title>Python for Beginners - Build 35 Resume Projects - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=s9Qh9fWeOAk" id="557">
+        <title>System Design was HARD until I Learned these 30 Concepts - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=8FcW-vDWOgY" id="558">
+        <title>Do this to 10x your DSA - YouTube</title>
+      </bookmark>
+      <bookmark href="https://medium.com/javarevisited/8-best-data-structures-and-algorithms-books-for-software-engineers-and-developers-4d3af68542e7" id="559">
+        <title>8 Best Data Structures and Algorithms Books for Software Engineers and Developers | by javinpaul | Javarevisited | Apr, 2025 | Medium</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=WqFt6YHHy50" id="560">
+        <title>Ex-Google Recruiter Explains: Why Nobody Hires Older Workers (And How to Fix It) - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=tiBeLLv5GJo" id="561">
+        <title>FastAPI Python Tutorial: Build an Analytics API from Scratch - YouTube</title>
+      </bookmark>
+      <bookmark href="https://dlthub.com/blog/iceberg-open-data-lakes?ref=dailydev" id="562">
+        <title>Why Iceberg + Python is the Future of Open Data Lakes</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@safallwa/start-learning-system-design-easily-30-core-concepts-simplified-03ffca45090a" id="563">
+        <title>🚀 Start Learning System Design Easily with 30 Core Concepts | by zahan safallwa | Apr, 2025 | Medium</title>
+      </bookmark>
+      <bookmark href="https://last9.io/blog/fastapi-python/?ref=dailydev" id="564">
+        <title>FastAPI Python for Infra and Ops, Made Simple | Last9</title>
+      </bookmark>
+      <bookmark href="https://dev.to/code42cate/stop-using-docker-like-its-2015-1o5l?ref=dailydev" id="565">
+        <title>Stop Using Docker like its 2015 - DEV Community</title>
+      </bookmark>
+      <bookmark href="https://newsletter.techworld-with-milan.com/p/how-does-netflix-manage-to-show-you?ref=dailydev" id="566">
+        <title>How does Netflix manage to show you a movie without interruptions?</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=0ahIpX6H2Fw" id="567">
+        <title>50+ Insane Ways To Use The NEW ChatGPT - YouTube</title>
+      </bookmark>
+      <bookmark href="https://strategizeyourcareer.com/p/from-zero-to-software-engineer-100?ref=dailydev" id="568">
+        <title>📚 From Zero to Software Engineer: 100+ Resources I Wish I Had at 18</title>
+      </bookmark>
+      <bookmark href="https://dev.to/code42cate/every-developer-needs-to-self-host-43mm?ref=dailydev" id="569">
+        <title>Every Developer Needs to Self-Host - DEV Community</title>
+      </bookmark>
+      <bookmark href="https://medium.com/javarevisited/master-coding-interview-preparation-in-2025-with-these-15-patterns-fd21e236b34f" id="570">
+        <title>Top 15 Coding Patterns to Crack Your Next Programming Interview | by javinpaul | Javarevisited | Apr, 2025 | Medium</title>
+      </bookmark>
+      <bookmark href="https://simonsc.medium.com/how-to-extract-saved-passwords-from-dbeaver-1cbc8aea6f5d" id="571">
+        <title>How to Extract Saved Passwords from DBeaver | by Simon SC | Medium</title>
+      </bookmark>
+      <bookmark href="https://medium.com/javarevisited/21-essential-system-design-building-blocks-for-software-engineers-c5f4120549c4" id="572">
+        <title>21 Essential System Design Building Blocks for Software Engineers | by javinpaul | Javarevisited | May, 2025 | Medium</title>
+      </bookmark>
+      <bookmark href="https://www.freecodecamp.org/news/automate-cicd-with-github-actions-streamline-workflow/?ref=dailydev" id="573">
+        <title>How to Automate CI/CD with GitHub Actions and Streamline Your Workflow</title>
+      </bookmark>
+      <bookmark href="https://towardsdatascience.com/rust-for-python-developers-why-you-should-take-a-look-at-the-rust-programming-language/?ref=dailydev" id="574">
+        <title>Rust for Python Developers: Why You Should Take a Look at the Rust Programming Language | Towards Data Science</title>
+      </bookmark>
+      <bookmark href="https://www.omgubuntu.co.uk/2025/04/ubuntu-25-04-post-install-tasks?ref=dailydev" id="575">
+        <title>11 Things to Do After Installing Ubuntu 25.04 - OMG! Ubuntu</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=lSAgnp4Iaek" id="576">
+        <title>The 21-Year-Old Who Destroyed LeetCode (Then Got Expelled) - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.docker.com/blog/master-docker-vs-code-supercharge-your-dev-workflow/?ref=dailydev" id="577">
+        <title>Master Docker and VS Code: Supercharge Your Dev Workflow | Docker</title>
+      </bookmark>
+      <bookmark href="https://docs.docker.com/build/building/best-practices/" id="578">
+        <title>Best practices | Docker Docs</title>
+      </bookmark>
+      <bookmark href="https://www.niraj.life/blog/vibe-coding?ref=dailydev" id="579">
+        <title>Vibe Coding: My Take</title>
+      </bookmark>
+      <bookmark href="https://github.com/TheAlgorithms/Python?tab=readme-ov-file" id="580">
+        <title>GitHub - TheAlgorithms/Python at dailydev</title>
+      </bookmark>
+      <bookmark href="https://adamj.eu/tech/2025/05/03/django-choices-change-without-migration/?ref=dailydev" id="581">
+        <title>Django: model field choices that can change without a database migration - Adam Johnson</title>
+      </bookmark>
+      <bookmark href="https://blog.dailydoseofds.com/p/25-most-important-mathematical-definitions-b0e?ref=dailydev" id="582">
+        <title>25 Most Important Mathematical Definitions in DS</title>
+      </bookmark>
+      <bookmark href="https://dev.to/code42cate/5-projects-that-will-actually-make-you-better-at-docker-5108?ref=dailydev" id="583">
+        <title>5 Projects That Will Actually Make You Better at Docker - DEV Community</title>
+      </bookmark>
+      <bookmark href="https://realpython.com/python-uv/?ref=dailydev" id="584">
+        <title>Managing Python Projects With uv: An All-in-One Solution – Real Python</title>
+      </bookmark>
+      <bookmark href="https://medium.com/javarevisited/the-ultimate-microservices-roadmap-for-developers-in-2025-22fd13028d3f" id="585">
+        <title>The 2025 Microservices Roadmap for Developers (with Resources) | by javinpaul | Javarevisited | Apr, 2025 | Medium</title>
+      </bookmark>
+      <bookmark href="https://www.beatcode.dev/?ref=dailydev" id="586">
+        <title>BeatCode - Test Your LeetCode Skills With Your Friends</title>
+      </bookmark>
+      <bookmark href="https://tkouleris.eu/#home" id="587">
+        <title>Thodoris Kouleris - Software Engineer</title>
+      </bookmark>
+      <bookmark href="https://www.hacksplaining.com/lessons" id="588">
+        <title>Lessons</title>
+      </bookmark>
+      <bookmark href="https://addyo.substack.com/p/applied-software-engineering-at-google?ref=dailydev" id="589">
+        <title>Applied &quot;Software Engineering at Google&quot; - by Addy Osmani</title>
+      </bookmark>
+      <bookmark href="https://api.daily.dev/r/I3kq5Dn8Z" id="590">
+        <title>api.daily.dev/r/I3kq5Dn8Z</title>
+      </bookmark>
+      <bookmark href="https://blog.amigoscode.com/p/16-api-terms-you-should-know?ref=dailydev" id="591">
+        <title>16 API Terms You Should Know</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=Keqvv4jV5Tk" id="592">
+        <title>Everything I Studied to Become a Machine Learning Scientist at Amazon with ZERO Tech Background - YouTube</title>
+      </bookmark>
+      <bookmark href="https://github.com/josephmisiti/awesome-machine-learning?ref=dailydev" id="593">
+        <title>GitHub - josephmisiti/awesome-machine-learning at dailydev</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=6qL9KbTXtns" id="594">
+        <title>GraphQL Super Simplified (Course) - YouTube</title>
+      </bookmark>
+      <bookmark href="https://devjournal.info/minio-aws-s3-but-free-and-open-source/?ref=dailydev" id="595">
+        <title>MinIO: AWS S3, but free and open-source – &gt; DevJournal.info</title>
+      </bookmark>
+      <bookmark href="https://blog.bytebytego.com/p/how-uber-built-odin-to-handle-38?ref=dailydev" id="596">
+        <title>How Uber Built Odin to Handle 3.8 Million Containers</title>
+      </bookmark>
+      <bookmark href="https://techcentral.co.za/billionaires-reality-distortion-fields/261678/?ref=dailydev" id="597">
+        <title>Tech billionaires need a break from their reality distortion fields - TechCentral</title>
+      </bookmark>
+      <bookmark href="https://justfuckingusehtml.com/?ref=dailydev" id="598">
+        <title>Just fucking use HTML</title>
+      </bookmark>
+      <bookmark href="https://machinelearningmastery.com/roadmap-to-python-in-2025/?ref=dailydev" id="599">
+        <title>Roadmap to Python in 2025 - MachineLearningMastery.com</title>
+      </bookmark>
+      <bookmark href="https://proandroiddev.com/proto-vs-json-when-to-use-which-and-why-525256a4d4ed?gi=9d5fa38ffc90&amp;ref=dailydev" id="600">
+        <title>Proto vs JSON: When to Use Which (and Why) | by Rahul Ray | Apr, 2025 | ProAndroidDev</title>
+      </bookmark>
+      <bookmark href="https://www.instantdb.com/essays/sync_future?ref=dailydev" id="601">
+        <title>Sync Engines are the Future</title>
+      </bookmark>
+      <bookmark href="https://techbeamers.com/python-code-quality-tools/?ref=dailydev" id="602">
+        <title>Top Python Code Quality Tools - TechBeamers</title>
+      </bookmark>
+      <bookmark href="https://leapcell.io/blog/peewee-most-graceful-orm-python-history?ref=dailydev" id="603">
+        <title>Peewee: The Most Graceful ORM in Python History | Leapcell</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=bQAUFgS657w" id="604">
+        <title>A Microsoft Engineer Made This Great Beginner Linux Distro - YouTube</title>
+      </bookmark>
+      <bookmark href="https://sebastianraschka.com/blog/2025/coding-llms-from-the-ground-up-a-complete-course.html?ref=dailydev" id="605">
+        <title>Coding LLMs from the Ground Up: A Complete Course</title>
+      </bookmark>
+      <bookmark href="https://permify.co/post/jwt-paseto/#how-does-token-based-authentication-work" id="606">
+        <title>JWT vs PASETO: New Era of Token-Based Authentication</title>
+      </bookmark>
+      <bookmark href="https://nickjanetakis.com/blog/switching-pip-to-uv-in-a-dockerized-flask-or-django-app?ref=dailydev" id="607">
+        <title>Switching pip to uv in a Dockerized Flask / Django App — Nick Janetakis</title>
+      </bookmark>
+      <bookmark href="https://codecrafters.io/" id="608">
+        <title>CodeCrafters | Advanced programming challenges</title>
+      </bookmark>
+      <bookmark href="https://blog.det.life/why-are-there-so-many-databases-87d334c5dce6" id="609">
+        <title>Why Are There So Many Databases?. A pocket guide to modern DB… | by Cai Parry-Jones | May, 2025 | Data Engineer Things</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@marcnealer/10-libraries-for-django-projects-04d6ea4c0370" id="610">
+        <title>10 Libraries for Django projects. Django remains and will continue to… | by Marc Nealer | Jun, 2025 | Medium</title>
+      </bookmark>
+      <bookmark href="https://www.blog.pythonlibrary.org/2025/06/25/an-intro-to-ty-the-extremely-fast-python-type-checker/?ref=dailydev" id="611">
+        <title>An Intro to ty - The Extremely Fast Python type checker - Mouse Vs Python</title>
+      </bookmark>
+      <bookmark href="https://www.tigrisdata.com/blog/dev-containers-python/?ref=dailydev" id="612">
+        <title>Standardizing Python Environments with Development Containers | Tigris Object Storage</title>
+      </bookmark>
+      <bookmark href="https://microservices.io/post/architecture/2025/04/25/microservices-authn-authz-part-1-introduction.html?ref=dailydev" id="613">
+        <title>Authentication and authorization in a microservice architecture: Part 1 - Introduction</title>
+      </bookmark>
+      <bookmark href="https://www.infoq.com/presentations/rust-database/?ref=dailydev" id="614">
+        <title>Rust: a Productive Language for Writing Database Applications - InfoQ</title>
+      </bookmark>
+      <bookmark href="https://www.freecodecamp.org/news/leetcode-dsa-concepts-handbook/?ref=dailydev" id="615">
+        <title>LeetCode Meditations: A Visual Handbook of Data Structures and Algorithms Concepts</title>
+      </bookmark>
+      <bookmark href="https://medium.com/algomaster-io/system-design-was-hard-until-i-learned-these-30-concepts-78042ff99cae" id="616">
+        <title>System Design was HARD until I Learned these 30 Concepts | by Ashish Pratap Singh | AlgoMaster.io | Jul, 2025 | Medium</title>
+      </bookmark>
+      <bookmark href="https://blog.bytebytego.com/p/ep171-the-generative-ai-tech-stack?ref=dailydev" id="617">
+        <title>EP171: The Generative AI Tech Stack - ByteByteGo Newsletter</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=IzHjURbQCaU" id="618">
+        <title>I built my own Redis in Go and it was too easy... - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=vdBL6owySj8" id="619">
+        <title>How To Self-Host n8n (VPS vs Your Computer) - YouTube</title>
+      </bookmark>
+      <bookmark href="https://docs.modular.com/mojo/why-mojo" id="620">
+        <title>Why Mojo🔥 | Modular</title>
+      </bookmark>
+      <bookmark href="https://thepalindrome.org/p/the-roadmap-of-mathematics-for-machine-learning?ref=dailydev" id="621">
+        <title>The Roadmap of Mathematics for Machine Learning</title>
+      </bookmark>
+      <bookmark href="https://github.com/siyuan-note/siyuan?ref=dailydev" id="622">
+        <title>siyuan-note/siyuan at dailydev</title>
+      </bookmark>
+      <bookmark href="https://google.github.io/comprehensive-rust/" id="623">
+        <title>Welcome to Comprehensive Rust 🦀 - Comprehensive Rust 🦀</title>
+      </bookmark>
+      <bookmark href="https://medium.com/data-science-in-your-pocket/kimi-k2-free-api-key-fb4a28900d4b" id="624">
+        <title>Kimi-k2 Free API Key. How to get Kimi-K2 free API key ? | by Mehul Gupta | Data Science in Your Pocket | Jul, 2025 | Medium</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@himanshusingour7/how-i-learned-system-design-d7444d454367" id="625">
+        <title>How I Learned System Design. – The honest journey from total… | by Himanshu Singour | Aug, 2025 | Medium</title>
+      </bookmark>
+      <bookmark href="https://medium.com/data-science-collective/mastering-n8n-from-scratch-a-step-by-step-guide-for-beginners-its-easier-than-you-think-2d7ca5d47277" id="626">
+        <title>Mastering n8n: Step-by-Step Beginner’s Guide | Data Science Collective</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@vishnugoswami6000/5-docker-networking-basics-every-beginner-should-actually-understand-7a558a6c5c0a" id="627">
+        <title>5 Docker Networking Basics Every Beginner Should Actually Understand | by Vishnu goswami | Aug, 2025 | Medium</title>
+      </bookmark>
+      <bookmark href="https://github.com/donnemartin/system-design-primer?ref=dailydev" id="628">
+        <title>donnemartin/system-design-primer at dailydev</title>
+      </bookmark>
+      <bookmark href="https://leapcell.io/blog/fastapi-performance-hacks?ref=dailydev" id="629">
+        <title>10 Ways to Make FastAPI Blazing Fast: from Code to Production | Leapcell</title>
+      </bookmark>
+      <bookmark href="https://github.com/unslothai/notebooks?ref=dailydev" id="630">
+        <title>unslothai/notebooks at dailydev</title>
+      </bookmark>
+      <bookmark href="https://build.starterstory.com/build/ios-bootcamp?utm_source=youtube&amp;utm_campaign=sebastian" id="631">
+        <title>Ship Your First iOS App in 9 Days Without Writing A Single Line of</title>
+      </bookmark>
+      <bookmark href="https://levelup.gitconnected.com/api-design-101-from-basics-to-best-practices-e3d59eca10d3" id="632">
+        <title>API Design 101: From Basics to Best Practices | by Hayk Simonyan | Level Up Coding</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=xk-O88q-aIs" id="633">
+        <title>Never `CD` in the terminal ever again - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.nextbigfuture.com/2025/08/new-sorting-algorithm-breakthrough-is-better-than-dijkstra.html?ref=dailydev" id="634">
+        <title>New Sorting Algorithm Breakthrough is Better than Dijkstra | NextBigFuture.com</title>
+      </bookmark>
+      <bookmark href="https://nickjanetakis.com/blog/things-to-think-about-when-dockerizing-your-app?ref=dailydev" id="635">
+        <title>Things to Think About When Dockerizing Your App — Nick Janetakis</title>
+      </bookmark>
+      <bookmark href="https://blog.langchain.com/how-to-build-an-agent/?ref=dailydev" id="636">
+        <title>How to Build an Agent</title>
+      </bookmark>
+      <bookmark href="https://api.daily.dev/r/O3Rej0s0S" id="637">
+        <title>api.daily.dev/r/O3Rej0s0S</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@himanshusingour7/how-we-migrated-db-1-to-db-2-1-billion-records-without-downtime-c034ce85d889" id="638">
+        <title>How We Migrated 1 Billion Records from DB1 to DB2 Without Downtime | by Himanshu Singour | Sep, 2025 | Medium</title>
+      </bookmark>
+      <bookmark href="https://blog.stackademic.com/how-to-get-rich-as-a-solo-software-developer-b2c86f008d30" id="639">
+        <title>How to Get Rich as a Solo Software Developer | by Mark Henry | Aug, 2025 | Stackademic</title>
+      </bookmark>
+      <bookmark href="https://medium.com/javarevisited/i-found-leetcode-for-system-design-and-its-awesome-1e9ae36d24d2" id="640">
+        <title>I Found Leetcode For System Design And Its Awesome | Javarevisited</title>
+      </bookmark>
+      <bookmark href="https://medium.com/javarevisited/the-only-book-i-read-for-my-faang-low-level-design-interviews-17ad36382caa" id="641">
+        <title>The Only Book I Read For My FAANG Low Level Design Interviews | by Nishant Tanwar 🕉️ | Javarevisited | Medium</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=q3HE1dFiJBI" id="642">
+        <title>FREE React Native Bootcamp in 30 HOURS 🎉 - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=H5FAxTBuNM8&amp;ref=dailydev" id="643">
+        <title>DevOps Full Course | Build and Deploy a Scalable Production Ready API - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=H5FAxTBuNM8" id="644">
+        <title>DevOps Full Course | Build and Deploy a Scalable Production Ready API - YouTube</title>
+      </bookmark>
+      <bookmark href="https://levelup.gitconnected.com/authentication-explained-when-to-use-basic-bearer-oauth2-jwt-sso-c3fb0aa083ef" id="645">
+        <title>Authorization Explained: When to Use RBAC, ABAC, ACL &amp; More | Level Up Coding</title>
+      </bookmark>
+      <bookmark href="https://stackoverflow.com/questions/4870935/django-enforcing-manytomanyfield-unique-items" id="646">
+        <title>python - Django - enforcing ManyToManyField unique items - Stack Overflow</title>
+      </bookmark>
+      <bookmark href="https://read.engineerscodex.com/p/how-to-not-write-garbage-code-by?ref=dailydev" id="647">
+        <title>How to Write &quot;Garbage Code&quot; (by Linus Torvalds)</title>
+      </bookmark>
+      <bookmark href="https://medium.com/javarevisited/25-google-interview-questions-for-software-engineers-with-resources-93e3f466f861" id="648">
+        <title>25 Google Interview Questions for Software Engineers(with Resources) | by javinpaul | Javarevisited | Sep, 2025 | Medium</title>
+      </bookmark>
+      <bookmark href="https://blog.algomaster.io/p/how-dns-actually-works?ref=dailydev" id="649">
+        <title>How DNS Actually Works - by Ashish Pratap Singh</title>
+      </bookmark>
+      <bookmark href="https://alternativeoss.com/?ref=dailydev" id="650">
+        <title>Open Source Alternative to Proprietary Software | AlternativeOSS</title>
+      </bookmark>
+      <bookmark href="https://towardsdatascience.com/how-to-build-an-ai-budget-planning-optimizer-for-your-2026-capex-review-langgraph-fastapi-and-n8n/?ref=dailydev" id="651">
+        <title>How to Build an AI Budget-Planning Optimizer for Your 2026 CAPEX Review: LangGraph, FastAPI, and n8n | Towards Data Science</title>
+      </bookmark>
+      <bookmark href="https://www.theinfinity.dev/tools" id="652">
+        <title>Open Source Tools Directory | TheInfinity</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=hNNhUxQHaLs" id="653">
+        <title>(8) How To Build an Engineering Profile That Attracts Recruiters 24/7 - YouTube</title>
+      </bookmark>
+      <bookmark href="https://mathspp.com/blog/uv-cheatsheet?ref=dailydev" id="654">
+        <title>uv cheatsheet | mathspp</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=0jHtyF_rCqU" id="655">
+        <title>(9) This AI Tool Just Made Code Reviews Easy - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=oQ5aBwweNkA" id="656">
+        <title>(9) This AI Tool Just Made Code Reviews Easy - YouTube</title>
+      </bookmark>
+      <bookmark href="https://towardsdatascience.com/dont-follow-generic-ml-engineer-roadmaps-do-this-instead-2/?ref=dailydev" id="657">
+        <title>How to Become a Machine Learning Engineer (Step-by-Step) | Towards Data Science</title>
+      </bookmark>
+      <bookmark href="https://github.com/jarulraj/periodic-table?ref=dailydev" id="658">
+        <title>GitHub - jarulraj/periodic-table at dailydev</title>
+      </bookmark>
+      <bookmark href="https://jardo.dev/undervalued-the-most-useful-design-pattern?ref=dailydev" id="659">
+        <title>Undervalued: The Most Useful Design Pattern | Jared Norman</title>
+      </bookmark>
+      <bookmark href="https://lucumr.pocoo.org/2025/7/26/virtual-threads/?ref=dailydev" id="660">
+        <title>From Async/Await to Virtual Threads | Armin Ronacher&apos;s Thoughts and Writings</title>
+      </bookmark>
+      <bookmark href="https://www.perplexity.ai/search/can-we-discuss-a-future-featur-07gC06zvT2e0YJVj2OpiEQ" id="661">
+        <title>Can we discuss a future feature of adding SMS message to a preconfigured phone...</title>
+      </bookmark>
+      <bookmark href="https://reshaped.so/blog/reshaped-oss?ref=dailydev" id="662">
+        <title>Reshaped is now open-source - Reshaped</title>
+      </bookmark>
+      <bookmark href="https://api.daily.dev/r/g5Zf5OccR" id="663">
+        <title>api.daily.dev/r/g5Zf5OccR</title>
+      </bookmark>
+      <bookmark href="https://dev.to/derstruct/so-i-quit-200k-job-to-write-a-framework-51p2?ref=dailydev" id="664">
+        <title>So I Quit $200k Job To Write A Framework - DEV Community</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@himanshusingour7/i-gave-2-hours-daily-to-dsa-system-design-best-decision-ever-af6c0ae6a938" id="665">
+        <title>I Gave 2 Hours Daily to DSA &amp; System Design, Best Decision Ever | by Himanshu Singour | Medium</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=E60bCKnkItM" id="666">
+        <title>(7) Why were 90s programmers so legendary? - YouTube</title>
+      </bookmark>
+      <bookmark href="https://shiftmag.dev/tame-python-chaos-with-uv-the-superpower-every-ai-engineer-needs-6051/?ref=dailydev" id="667">
+        <title>Goodbye Python chaos: Meet uv!</title>
+      </bookmark>
+      <bookmark href="https://www.freecodecamp.org/news/improve-your-programming-skills-by-building-games/?ref=dailydev" id="668">
+        <title>How to Improve Your Programming Skills by Building Games</title>
+      </bookmark>
+      <bookmark href="https://blog.yakkomajuri.com/blog/python-to-node?ref=dailydev" id="669">
+        <title>Why we migrated from Python to Node.js</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=by53T03Eeds" id="670">
+        <title>(2) This C code should be ILLEGAL. It&apos;s also fantastic. - YouTube</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@himanshusingour7/approach-dsa-problems-the-right-way-c1c0d1caffc0" id="671">
+        <title>Approach DSA Problems the Right Way | by Himanshu Singour | Medium</title>
+      </bookmark>
+      <bookmark href="https://newsletter.systemdesign.one/p/commands-in-git?ref=dailydev" id="672">
+        <title>21 Git Commands for Software Engineers - by Neo Kim</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=BWSh-B1Nc40" id="673">
+        <title>(1) Coding in 2026: What No One Tells You - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.pcgamer.com/software/linux/im-brave-enough-to-say-it-linux-is-good-now-and-if-you-want-to-feel-like-you-actually-own-your-pc-make-2026-the-year-of-linux-on-your-desktop/?ref=dailydev" id="674">
+        <title>I&apos;m brave enough to say it: Linux is good now, and if you want to feel like you actually own your PC, make 2026 the year of Linux on (your) desktop | PC Gamer</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=19adefQ1bGg" id="675">
+        <title>(16) Docker just got some massive upgrades - YouTube</title>
+      </bookmark>
+      <bookmark href="https://taphouse.multimodalsolutions.gr/" id="676">
+        <title>Taphouse - The Best Homebrew GUI for macOS | Flatpak Alternative for Mac</title>
+      </bookmark>
+      <bookmark href="https://ollama.com/search?page=7" id="677">
+        <title>Ollama</title>
+      </bookmark>
+      <bookmark href="https://ollama.com/library/devstral-2/tags" id="678">
+        <title>Tags · devstral-2</title>
+      </bookmark>
+      <bookmark href="https://ollama.com/library/qwen3-coder:30b-a3b-fp16" id="679">
+        <title>qwen3-coder:30b-a3b-fp16</title>
+      </bookmark>
+      <bookmark href="https://github.com/Akash-nath29/Coderrr" id="680">
+        <title>GitHub - Akash-nath29/Coderrr: Your friendly neighbourhood Open Source Coding Agent</title>
+      </bookmark>
+      <bookmark href="https://www.vengenceui.com/?ref=dailydev" id="681">
+        <title>VengeanceUI - Premium React Components</title>
+      </bookmark>
+      <bookmark href="https://www.freecodecamp.org/news/harvard-cs50-2026-free-computer-science-university-course/?ref=dailydev" id="682">
+        <title>Harvard CS50 2026 – Free Computer Science University Course</title>
+      </bookmark>
+      <bookmark href="https://tonystr.net/blog/git_immitation?ref=dailydev" id="683">
+        <title>I made my own git | TonyStr&apos;s blog</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/results?search_query=how+to+create+microservices+in+django+rest+framework" id="684">
+        <title>(1) how to create microservices in django rest framework - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=8Fd2F2MjbnM" id="685">
+        <title>(1) Step-by-Step: Building a Scalable Microservice App with RabbitMQ and Django - YouTube</title>
+      </bookmark>
+      <bookmark href="https://swayam-plus.swayam2.ac.in/ai-for-all-courses" id="686">
+        <title>SWAYAM Plus</title>
+      </bookmark>
+      <bookmark href="https://onlinecourses.nptel.ac.in/noc19_cs85/preview" id="687">
+        <title>Deep Learning Part 1 (IITM) - Course</title>
+      </bookmark>
+      <bookmark href="https://www.udemy.com/course/15-days-of-sql/" id="688">
+        <title>15 Days of SQL: The Complete SQL Masterclass 2026</title>
+      </bookmark>
+      <bookmark href="https://newsletter.manager.dev/p/dont-become-an-engineering-manager?ref=dailydev" id="689">
+        <title>Don&apos;t become an Engineering Manager - by Anton Zaides</title>
+      </bookmark>
+      <bookmark href="https://github.com/donnemartin/system-design-primer/tree/master" id="690">
+        <title>donnemartin/system-design-primer: Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.</title>
+      </bookmark>
+      <bookmark href="https://www.thecareerarc.in/" id="691">
+        <title>TheCareerArc — AI, Tech &amp; Career Decoded</title>
+      </bookmark>
+      <bookmark href="https://github.com/ashishps1/awesome-leetcode-resources" id="692">
+        <title>ashishps1/awesome-leetcode-resources: Awesome LeetCode resources to learn Data Structures and Algorithms and prepare for Coding Interviews.</title>
+      </bookmark>
+    </folder>
+    <bookmark href="https://www.youtube.com/watch?v=8ynLrKHP02Y" id="276">
+      <title>Adding a session timeout in Django - YouTube</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/playlist?list=PLwu1p7jK5YEUhRNJpzLYa8nhWRnJdPR6p" id="277">
+      <title>Django + Discord Oauth2 - YouTube</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/watch?v=xd3NlIXOZSY&amp;pp=ygUdZGphbmdvIG9hdXRoIHRvb2xraXQgdHV0b3JpYWw%3D" id="278">
+      <title>Django-Vuejs-P2: Custom model and access_token in django-oauth-toolkit - YouTube</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/watch?v=jOuQc0QoxNg" id="279">
+      <title>Django OAuth Toolkit - YouTube</title>
+    </bookmark>
+    <bookmark href="https://chibisov.github.io/drf-extensions/docs/" id="280">
+      <title>IMP - Django Rest Framework extensions documentation</title>
+    </bookmark>
+    <bookmark href="https://free-for.dev/#/" id="281">
+      <title>Free for Developers</title>
+    </bookmark>
+    <folder id="282">
+      <title>Finance</title>
+      <bookmark href="https://www.tickertape.in/screener/mutual-fund" id="297">
+        <title>Mutual Fund Screener India: Real Time MF Analysis Tool | Tickertape</title>
+      </bookmark>
+      <bookmark href="https://www.advisorkhoj.com/mutual-funds-research/rolling-returns?category=Equity:%20Mid%20Cap&amp;schemes=Tata%20Mid%20Cap%20Gr%20Fund%20Dir%20Gr,Axis%20MidCap%20Reg%20Gr,Mirae%20Asset%20MidCap%20Dir%20Gr%20Fund,ICICI%20Pru%20MidCap%20Dir%20Gr,HDFC%20Mid-Cap%20Opportunities%20Dir%20Gr&amp;start_date=01-01-2020&amp;period=5%20Year" id="298">
+        <title>Mutual Fund Rolling Returns of Equity: Mid Cap schemes versus Category Returns | Advisorkhoj, India</title>
+      </bookmark>
+      <bookmark href="https://www.morningstar.com/" id="299">
+        <title>Morningstar | Empowering Investor Success</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=MkBulXQ444o" id="300">
+        <title>Ultimate Credit Card MasterClass for FREE | Ep 40 - YouTube</title>
+      </bookmark>
+    </folder>
+    <bookmark href="https://neetcode.io/roadmap" id="283">
+      <title>Roadmap dsa neetcode</title>
+    </bookmark>
+    <bookmark href="https://bugfree.ai/?via=nishant" id="308">
+      <title>Master System Design &amp; Behavioral Interviews Like Leetcode | bugfree.ai</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/watch?v=5ME1cay51BA" id="309">
+      <title>DevOps Full Course 2025 | DevOps Tutorial For Beginners | Intellipaat - YouTube</title>
+    </bookmark>
+    <bookmark href="https://quickref.me/" id="310">
+      <title>QuickRef.ME - Quick Reference Cheat Sheet</title>
+    </bookmark>
+    <bookmark href="https://www.educative.io/interview-prep/coding?page=roadmap" id="311">
+      <title>Prep</title>
+    </bookmark>
+    <folder id="312">
+      <title>AI</title>
+      <bookmark href="https://alveotechnologies.atlassian.net/rovodev/overview" id="328">
+        <title>Rovo Dev</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@veerareddyvishal56/how-i-made-claude-code-work-with-databricks-llms-introducing-lynkr-open-source-proxy-for-fd42abc78229#id_token=eyJhbGciOiJSUzI1NiIsImtpZCI6ImM4MTZkMzM3YjgzNjVhMDZhODUxYWQ4MDAxNmMxNzEwOTk0OTI2MDkiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL2FjY291bnRzLmdvb2dsZS5jb20iLCJhenAiOiIyMTYyOTYwMzU4MzQtazFrNnFlMDYwczJ0cDJhMmphbTRsamRjbXMwMHN0dGcuYXBwcy5nb29nbGV1c2VyY29udGVudC5jb20iLCJhdWQiOiIyMTYyOTYwMzU4MzQtazFrNnFlMDYwczJ0cDJhMmphbTRsamRjbXMwMHN0dGcuYXBwcy5nb29nbGV1c2VyY29udGVudC5jb20iLCJzdWIiOiIxMDIxMzc5MDI1NDMzODA4MTYyMjEiLCJlbWFpbCI6ImRlcmVrMTgxMjk1QGdtYWlsLmNvbSIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJuYmYiOjE3NzE0OTM3MjMsIm5hbWUiOiJEZXJlayBTdG9uZWJhbmtzIiwicGljdHVyZSI6Imh0dHBzOi8vbGgzLmdvb2dsZXVzZXJjb250ZW50LmNvbS9hL0FDZzhvY0tDbnd0UFB6SF9aTk9YZE5PNDdMYUt5SnpqcjlLX2xYZlNyTEhnbXZWSjZMdS0zZU09czk2LWMiLCJnaXZlbl9uYW1lIjoiRGVyZWsiLCJmYW1pbHlfbmFtZSI6IlN0b25lYmFua3MiLCJpYXQiOjE3NzE0OTQwMjMsImV4cCI6MTc3MTQ5NzYyMywianRpIjoiMzllZjg0ZDM4YTdlZjA5ZTQyNGQyZTIyNGZiYzg2YTdhYTFmZmQxOCJ9.dNkD1dYfhQkK2Aa-SVR4__GBs_Y2_X6MenBUIvEzopR8PckhSwCGcB28cl1dorE57-MG-5wrdwvSVSJ3r0bJDPAb1Y-U-Iz5Kdto4ZvyC1W2c8gomHLOThtRvjKIe_H1ITDKFvCz64cK-N5JsIn3-cWp-FeXrc8fEy9yGdt437lcjdLXw5fg8eipCF6M7_1C0SXszqT7FDiecaNvLDGZR8dNgeidI6eU0sPZHYwS0UVn-Jsds9sBBUYOCJfJifjDawgle95FyyUxpJZ5dZy5fl_beyeh1RG7aupFUeAnn1EuNY6P0_ZEVY3pPif6ZSGbPOcFYEtcT_2TK7W9xqKEDA" id="329">
+        <title>How I Made Claude Code Work with Databricks LLM’s Introducing Lynkr (Open-Source Proxy for Anthropic Backend) | by Vishal | Medium</title>
+      </bookmark>
+      <bookmark href="https://github.com/Fast-Editor/Lynkr" id="330">
+        <title>GitHub - Fast-Editor/Lynkr: Streamline your workflow with Lynkr, a CLI tool that acts as an HTTP proxy for efficient code interactions using Claude Code CLI.</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/shorts/nuRjcASTokE" id="331">
+        <title>Run Claude Code for Free! - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=fsKdZYxXxBQ" id="332">
+        <title>(1) Finally Found Anthropic FREE Open Source Claude Model (claude-4.5-opus-high-reasoning) - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=AZ5HWtIdXO0" id="333">
+        <title>How To Get Unlimited Claude Code Free.. (Better Then Cursor Trial) - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=vtWMgVCMsx8" id="334">
+        <title>GLM-5 is unbelievable (Opus for 20% the cost??) - YouTube</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@zhamdi/running-airllm-locally-on-apple-silicon-not-so-good-2b48d41cdb7c" id="335">
+        <title>Running AirLLM Locally on Apple Silicon: Not So Good | by Zied Hamdi - https://github.com/ziedHamdi | Jan, 2026 | Medium</title>
+      </bookmark>
+      <bookmark href="https://pub.towardsai.net/run-70b-llms-on-4gb-gpu-with-airllm-795185975f3b" id="336">
+        <title>Run 70B LLMs on 4GB GPU With AirLLM | Towards AI</title>
+      </bookmark>
+      <bookmark href="https://github.com/microsoft/BitNet" id="337">
+        <title>GitHub - microsoft/BitNet: Official inference framework for 1-bit LLMs · GitHub</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=C4OYJAs4O60" id="365">
+        <title>bitnet.cpp from Microsoft: Run LLMs locally on CPU! (hands-on) - YouTube</title>
+      </bookmark>
+      <bookmark href="https://huggingface.co/Jackrong/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled" id="366">
+        <title>Jackrong/Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled · Hugging Face</title>
+      </bookmark>
+      <bookmark href="https://developer.nvidia.com/nemotron#section-nvidia-nemotron-models" id="367">
+        <title>Nemotron AI Models | NVIDIA Developer</title>
+      </bookmark>
+      <bookmark href="https://openrouter.ai/chat?room=orc-1774779908-87CesXSUbSqexeQTpF0v" id="368">
+        <title>nemotron 3 super</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=AjoD5GqosTk" id="369">
+        <title>How to use Claude Code FREE Forever | STOP Paying $200/m - YouTube</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@keury900/using-claude-code-for-free-3bc5091ac0de" id="370">
+        <title>Using Claude Code for Free. I was in those days, where I reach the… | by Keuri Castillo | Medium</title>
+      </bookmark>
+      <bookmark href="https://github.com/BerriAI/litellm" id="371">
+        <title>BerriAI/litellm: Python SDK, Proxy Server (AI Gateway) to call 100+ LLM APIs in OpenAI (or native) format, with cost tracking, guardrails, loadbalancing and logging. [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, VLLM, NVIDIA NIM]</title>
+      </bookmark>
+      <bookmark href="https://developer.puter.com/tutorials/free-unlimited-claude-35-sonnet-api/" id="372">
+        <title>Free, Unlimited Claude API</title>
+      </bookmark>
+      <bookmark href="https://ai.plainenglish.io/i-didnt-pay-a-single-dollar-to-use-claude-code-here-s-exactly-how-979b40132b02" id="373">
+        <title>I Didn’t Pay a Single Dollar to Use Claude Code — Here’s Exactly How | by Ayesha Mughal | Feb, 2026 | Artificial Intelligence in Plain English</title>
+      </bookmark>
+      <bookmark href="https://x.com/Fried_rice/status/2038894956459290963" id="374">
+        <title>Chaofan Shou on X: &quot;Claude code source code has been leaked via a map file in their npm registry! Code: https://t.co/jBiMoOzt8G https://t.co/rYo5hbvEj8&quot; / X</title>
+      </bookmark>
+      <bookmark href="https://claudemarketplaces.com/" id="402">
+        <title>Claude Code Plugins | Skills, MCP Servers &amp; Marketplace Directory</title>
+      </bookmark>
+      <bookmark href="https://huggingface.co/collections/microsoft/vibevoice" id="403">
+        <title>VibeVoice - a microsoft Collection</title>
+      </bookmark>
+      <bookmark href="https://pi.dev/packages" id="404">
+        <title>Packages - pi.dev</title>
+      </bookmark>
+      <bookmark href="https://claude.ai/public/artifacts/485b1c8c-103c-409c-b0d8-09856c0fd2fe" id="405">
+        <title>Local LLM Guide for Apple Silicon: Choose the Right Model | Claude</title>
+      </bookmark>
+      <bookmark href="https://blog.agent-one.dev/introducing-ai-model-directory?ref=dailydev" id="406">
+        <title>Introducing the AI Model Directory</title>
+      </bookmark>
+      <bookmark href="https://medium.com/codex/beyond-rag-gpt-4-and-vector-databases-for-mind-map-creation-fc19d431ac11" id="407">
+        <title>Beyond RAG: GPT-4 and Vector Databases for Mind Map Creation | by Francesco Franco | CodeX | Medium</title>
+      </bookmark>
+      <bookmark href="https://compilefuture.com/blog/how-to-use-claude-code-free-unlimited/" id="408">
+        <title>How to Use Claude Code FREE UNLIMITED (No GPU, No Limits!) 🤯 - CompileFuture</title>
+      </bookmark>
+      <bookmark href="https://docs.google.com/document/d/1U465k1q-E-Ve5blpCXJOaGP8GYoE-e_TbyWthbIEuNg/edit?tab=t.0" id="409">
+        <title>How to Use Claude Code FREE &amp; UNLIMITED (No GPU, No Limits - Google Docs</title>
+      </bookmark>
+      <bookmark href="https://github.com/VectifyAI/PageIndex" id="410">
+        <title>VectifyAI/PageIndex: 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/playlist?list=PL8O9iwxpgTOIZ7FGQIzrXjx1zd7qJsP4u" id="411">
+        <title>(42) Claude Code - YouTube</title>
+      </bookmark>
+      <bookmark href="https://docs.google.com/document/d/1Kk8WpWeX0uEHWVS1lK0voWapiwqzj3shOrRhaFQvIbY/edit?tab=t.0" id="438">
+        <title>Graphify: Step-by-Step Setup Guide - Google Docs</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=Rssu7r8ANik" id="439">
+        <title>(15) Claude Code FREE UNLIMITED 2026 🤯 (No Ollama, No GPU, No Nvidia Nim) - YouTube</title>
+      </bookmark>
+      <bookmark href="https://github.com/bitan-del/zap" id="440">
+        <title>bitan-del/zap: Zap — high-performance CLI proxy that filters command output to save 60-90% AI tokens</title>
+      </bookmark>
+      <bookmark href="https://support.claude.com/en/articles/14554000-claude-code-power-user-tips" id="441">
+        <title>Claude Code power user tips | Claude Help Center</title>
+      </bookmark>
+      <bookmark href="https://www.reddit.com/r/ClaudeCode/comments/1m5je9c/can_we_have_all_the_power_user_secrets_to_using/" id="442">
+        <title>Can we have all the power user secrets to using Claude Code in one place pls. As a daily user I’m curious to know what MCPs and Claude code UI, techniques are you all using. So we all could benefit. : r/ClaudeCode</title>
+      </bookmark>
+      <bookmark href="https://drive.google.com/drive/folders/15HVFCimN2kd1uxLfB41RSYvCIfRg9SeK" id="443">
+        <title>multi-agent-coding-workflow-Kun_Chan - Google Drive</title>
+      </bookmark>
+      <bookmark href="https://github.com/asgeirtj/system_prompts_leaks/tree/main" id="444">
+        <title>asgeirtj/system_prompts_leaks: Extracted system prompts from Anthropic - Claude Fable 5, Opus 4.8, Claude Code, Claude Design. OpenAI - ChatGPT 5.5 Thinking, GPT 5.5 Instant, Codex. Google - Gemini 3.5 Flash, 3.1 Pro, Antigravity. xAI - Grok, Cursor, Copilot, VS Code, Perplexity, and more. Updated regularly.</title>
+      </bookmark>
+      <bookmark href="https://github.com/teamchong/pxpipe" id="445">
+        <title>teamchong/pxpipe: cut Fable 5 token usage by rendering text context as images</title>
+      </bookmark>
+      <bookmark href="https://github.com/kuitos/opencode-claude-memory" id="446">
+        <title>kuitos/opencode-claude-memory: OpenCode plugin for Claude Code memory: persistent local Markdown memory shared with Claude Code, zero config, no migration.</title>
+      </bookmark>
+      <bookmark href="https://github.com/vava-nessa/free-coding-models" id="447">
+        <title>vava-nessa/free-coding-models: Find, benchmark and install in CLI 170+ FREE coding LLM models across 15+ providers in real time</title>
+      </bookmark>
+      <bookmark href="https://github.com/mempalace/mempalace" id="458">
+        <title>MemPalace/mempalace: The best-benchmarked open-source AI memory system. And it&apos;s free.</title>
+      </bookmark>
+      <bookmark href="https://github.com/tashfeenahmed/freellmapi" id="459">
+        <title>tashfeenahmed/freellmapi: OpenAI-compatible proxy that stacks the free tiers of 28 LLM providers (~4B tokens/month) behind one /v1 endpoint — plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.</title>
+      </bookmark>
+      <bookmark href="https://www.adamhjk.com/blog/a-practical-guide-to-reducing-token-spend?via=dailydev" id="460">
+        <title>A Practical Guide to Reducing Token Spend · Adam Jacob</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@creativeaininja/claude-code-and-obsidian-turn-your-note-taking-app-from-a-graveyard-into-a-living-second-brain-eeed1d1375bf" id="461">
+        <title>Claude Code and Obsidian: Turn Your Note-Taking App from a Graveyard into a Living Second Brain | by Kristopher Dunham | Medium</title>
+      </bookmark>
+      <bookmark href="https://github.com/NateBJones-Projects/ringer" id="462">
+        <title>NateBJones-Projects/ringer: Ringer — parallel AI-agent swarm orchestrator. Ringside — its native mission-control HUD. Fable-quality output without Fable-level burn.</title>
+      </bookmark>
+      <bookmark href="https://www.projectminimi.com/" id="463">
+        <title>minimi - your memory that closes open loops</title>
+      </bookmark>
+      <bookmark href="https://github.com/Avijit07x/claude-db" id="464">
+        <title>Avijit07x/claude-db: Persistent memory for Claude Code. Bring your own database.</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=M24yg6ZM7-I" id="465">
+        <title>I Can&apos;t Believe This AI Model Fits in 14 Megabytes (Needle 2) - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.onesuperbrain.com/" id="466">
+        <title>Superbrain — Best AI Coding Agent Built For Teams</title>
+      </bookmark>
+      <bookmark href="https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90" id="467">
+        <title>Portal by Spotify cut my Claude Code token usage by 90% | Spotify Engineering</title>
+      </bookmark>
+      <bookmark href="https://github.com/Gitlawb/openclaude" id="478">
+        <title>GitHub - Gitlawb/openclaude: runs anywhere. uses anything · GitHub</title>
+      </bookmark>
+      <bookmark href="https://justvugg.github.io/colibri/#models" id="479">
+        <title>colibri</title>
+      </bookmark>
+      <bookmark href="https://huggingface.co/convaiinnovations/laya" id="480">
+        <title>convaiinnovations/laya · Hugging Face</title>
+      </bookmark>
+      <bookmark href="https://huggingface.co/Snugasabug/laya-finetuned-rlcd-GGUF/tree/main" id="481">
+        <title>Snugasabug/laya-finetuned-rlcd-GGUF at main</title>
+      </bookmark>
+      <bookmark href="https://www.claudemod.com/" id="482">
+        <title>ClaudeMod — Directory for Claude Code Mods, Skills &amp; Tools</title>
+      </bookmark>
+      <bookmark href="https://huggingface.co/spaces/shreyask/open-jev-demo" id="483">
+        <title>open-jev demo · five System One models - a Hugging Face Space by shreyask</title>
+      </bookmark>
+      <bookmark href="https://sourceforge.net/projects/jev-ultrafast.mirror/" id="484">
+        <title>Jev Ultrafast download | SourceForge.net</title>
+      </bookmark>
+      <bookmark href="https://github.com/CopilotKit/OpenDots" id="485">
+        <title>GitHub - CopilotKit/OpenDots: Your always-on AI coworkers that move between text, calls, and Slack. · GitHub</title>
+      </bookmark>
+      <bookmark href="https://github.com/CopilotKit/OpenMuse" id="486">
+        <title>GitHub - CopilotKit/openmuse: A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI. · GitHub</title>
+      </bookmark>
+      <bookmark href="https://railsetu.beatkingkrrish9500.chatgpt.site/" id="487">
+        <title>RailSetu — A better way through the waitlist</title>
+      </bookmark>
+      <bookmark href="https://aidive.dev/" id="498">
+        <title>AIDive — AI videos, explained in writing</title>
+      </bookmark>
+      <bookmark href="https://anoma.ly/notes/opencode-2-0/?via=dailydev" id="499">
+        <title>OpenCode 2.0</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/watch?v=ZeXz1CHnCFg" id="500">
+        <title>(24) 4 Open Source Tools That Feel Illegal To Be Free - YouTube</title>
+      </bookmark>
+      <bookmark href="https://github.com/VictorTaelin/OptMem" id="501">
+        <title>GitHub - VictorTaelin/OptMem: Permanent memory for AI agents. A 426-token prompt, a script, plug and play. · GitHub</title>
+      </bookmark>
+      <bookmark href="https://github.com/akitaonrails/ai-memory" id="502">
+        <title>GitHub - akitaonrails/ai-memory: Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors · GitHub</title>
+      </bookmark>
+      <bookmark href="https://blog.stackademic.com/10-best-ai-github-repositories-to-supercharge-your-agent-886aad14e5f6" id="503">
+        <title>10 Best AI GitHub Repositories to Supercharge Your Agent | by Kevin Meneses González | Oct, 2026 | Stackademic</title>
+      </bookmark>
+      <bookmark href="https://www.tinkered.ai/" id="504">
+        <title>Build, Simulate &amp; Deploy Hardware with AI | Tinkered</title>
+      </bookmark>
+      <bookmark href="https://github.com/yibie/awesome-jev" id="505">
+        <title>GitHub - yibie/awesome-jev: A curated list of public projects, integrations, and discussions built on Jev — TypeSafe AI&apos;s System One model for typed decisions. · GitHub</title>
+      </bookmark>
+      <bookmark href="https://github.com/Agent-Field/CodeAF" id="506">
+        <title>GitHub - Agent-Field/CodeAF: Open-Source Software factory for Open Models · GitHub</title>
+      </bookmark>
+      <bookmark href="https://github.com/microsoft/TokenEconomizer" id="507">
+        <title>GitHub - microsoft/TokenEconomizer: Experience-Driven Black-Box Cost Control for Coding Agents · GitHub</title>
+      </bookmark>
+      <bookmark href="https://www.opensourcealternatives.to/category/developer-tools" id="518">
+        <title>Open Source Developer Tools</title>
+      </bookmark>
+      <bookmark href="https://www.opensourcealternatives.to/category/ai-and-machine-learning" id="519">
+        <title>Open Source AI &amp; Machine Learning Tools</title>
+      </bookmark>
+      <bookmark href="https://bend-lang.com/" id="520">
+        <title>Bend</title>
+      </bookmark>
+    </folder>
+    <bookmark href="https://www.commontools.org/" id="313">
+      <title>Free Online Tools - Commontools.org</title>
+    </bookmark>
+    <bookmark href="https://handy.computer/" id="314">
+      <title>Handy</title>
+    </bookmark>
+    <bookmark href="https://xdaforums.com/f/motorola-one-power-roms-kernels-recoveries-ot.8163/" id="338">
+      <title>Motorola One Power ROMs, Kernels, Recoveries, &amp; Ot | XDA Forums</title>
+    </bookmark>
+    <bookmark href="https://projects.100xdevs.com/tracks/rust-bootcamp/Rust-Bootcamp-1" id="346">
+      <title>Rust Bootcamp</title>
+    </bookmark>
+    <bookmark href="https://github.com/ashishps1/awesome-system-design-resources" id="347">
+      <title>GitHub - ashishps1/awesome-system-design-resources: Learn System Design concepts and prepare for interviews using free resources. · GitHub</title>
+    </bookmark>
+    <bookmark href="https://github.com/git/git/commit/e83c5163316f89bfbde7d9ab23ca2e25604af290#diff-2b7814d3fca2e99e56c51b6ff2aa313ea6e9da6424804240aa8ad891fdfe0900" id="348">
+      <title>Initial revision of &quot;git&quot;, the information manager from hell · git/git@e83c516</title>
+    </bookmark>
+    <bookmark href="https://github.com/actuallymentor/battery" id="349">
+      <title>actuallymentor/battery: CLI/GUI for managing the battery charging status for Apple silicon (M1, M2, M3) Macs</title>
+    </bookmark>
+    <bookmark href="https://github.com/saivinay1805/CineWall-App/releases/tag/v1.0" id="350">
+      <title>Release CineWall v1.0 · saivinay1805/CineWall-App</title>
+    </bookmark>
+    <bookmark href="https://www.codecademy.com/learn/learn-data-structures-and-algorithms-with-python/modules/nodes/cheatsheet" id="351">
+      <title>Learn Data Structures and Algorithms with Python: Nodes Cheatsheet | Codecademy</title>
+    </bookmark>
+    <bookmark href="https://github.com/microsoft/RustTraining?ref=dailydev" id="375">
+      <title>microsoft/RustTraining at dailydev</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/watch?v=S07ooFovob4" id="383">
+      <title>DJ - Building Microservice Architecture for scale with Django - DjangoCon US 2022 - YouTube</title>
+    </bookmark>
+    <bookmark href="https://github.com/pllk/cphb/" id="384">
+      <title>pllk/cphb: Competitive Programmer&apos;s Handbook</title>
+    </bookmark>
+    <bookmark href="https://cses.fi/book/index.php" id="385">
+      <title>CSES - Competitive programming books</title>
+    </bookmark>
+    <bookmark href="https://github.com/can1357/pon" id="386">
+      <title>can1357/pon: Python 3.14, compiled to metal — JIT &amp; AoT native compiler and runtime in Rust. Cranelift backend, ruff parser, Green Tea GC, byte-exact differential testing against CPython.</title>
+    </bookmark>
+    <bookmark href="https://dillo-browser.github.io/news/migration-from-github/" id="387">
+      <title>Migrating Dillo from GitHub</title>
+    </bookmark>
+    <bookmark href="https://usaco.guide/general/using-this-guide" id="388">
+      <title>Using This Guide · USACO Guide</title>
+    </bookmark>
+    <bookmark href="https://arxiv.org/" id="412">
+      <title>arXiv.org e-Print archive</title>
+    </bookmark>
+    <bookmark href="https://www.udemy.com/course/fastapi-generative-ai-bootcamp/?couponCode=SEPT26" id="413">
+      <title>The Complete FastAPI Generative AI Bootcamp</title>
+    </bookmark>
+    <bookmark href="https://blog.intramind-srl.com/en/home/post/claude-code-projects-your-ai-chief-of-staff-try-it?via=dailydev" id="421">
+      <title>IntraBlog | Claude Code Projects: Your AI Chief of Staff, Try It</title>
+    </bookmark>
+    <bookmark href="https://github.com/donnemartin/system-design-primer" id="422">
+      <title>GitHub - donnemartin/system-design-primer: Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards. · GitHub</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/watch?v=soTfFFIQQ8U" id="423">
+      <title>(40) Design Software Systems Like a Senior Engineer – Complete Course - YouTube</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/watch?v=mZ27vUoOEB0" id="424">
+      <title>(50) I Bet Nobody Has Ever Explained the Backend Ecosystem Like This Before - YouTube</title>
+    </bookmark>
+    <bookmark href="https://bobbyiliev.com/post/how-i-would-learn-devops-from-scratch-in-2026/?via=dailydev" id="425">
+      <title>How I Would Learn DevOps From Scratch in 2026: 9 Free Sites, in Order | Bobby Iliev</title>
+    </bookmark>
+  </folder>
+  <folder id="20">
+    <title>server</title>
+    <bookmark href="http://localhost:8080/alvcloudcp/" id="50">
+      <title>server</title>
+    </bookmark>
+    <bookmark href="http://localhost:8080/swagger/" id="51">
+      <title>local</title>
+    </bookmark>
+    <bookmark href="http://127.0.0.1:8000/swagger/" id="52">
+      <title>iris-server</title>
+    </bookmark>
+    <bookmark href="http://0.0.0.0:8000/swagger/" id="53">
+      <title>server iris 8000</title>
+    </bookmark>
+    <bookmark href="https://api.platypus.dev.alvcloud.net:8443/alvcloudcp/" id="54">
+      <title>platypus admin</title>
+    </bookmark>
+    <bookmark href="https://api.platypus.dev.alvcloud.net:8443/swagger/" id="55">
+      <title>platypus</title>
+    </bookmark>
+    <bookmark href="https://api.cornelius-sns-dev.alvcloud.net:8443/alvcloudcp/" id="56">
+      <title>Cor admin - spain</title>
+    </bookmark>
+    <bookmark href="https://api.cornelius-sns-dev.alvcloud.net:8443/swagger/" id="57">
+      <title>Cor - spain</title>
+    </bookmark>
+    <bookmark href="https://results-ger.cornelius.dev.alvcloud.net/portal" id="58">
+      <title>Alveo Result Portal - spain - dev</title>
+    </bookmark>
+    <bookmark href="https://api-ita.cornelius.qa.alvcloud.net:8443/alvcloudcp/" id="59">
+      <title>Cor - QA - Italy - admin</title>
+    </bookmark>
+    <bookmark href="https://api-ita.cornelius.qa.alvcloud.net:8443/swagger/" id="138">
+      <title>Cor - QA - Italy - admin</title>
+    </bookmark>
+    <bookmark href="https://results-ita.cornelius.qa.alvcloud.net/login" id="139">
+      <title>Alveo Result Portal - qa - italy</title>
+    </bookmark>
+    <bookmark href="https://iris-api.dev.alvcloud.net/swagger/" id="140">
+      <title>IrisAPI - DEV</title>
+    </bookmark>
+    <bookmark href="https://iris-api.qa.alvcloud.net/docs#/" id="141">
+      <title>irisApi - QA</title>
+    </bookmark>
+    <bookmark href="https://api-ind.cornelius.ver.alvcloud.net:8443/alvcloudcp/" id="142">
+      <title>COR - IND</title>
+    </bookmark>
+    <bookmark href="https://api-usa.cornelius.ver.alvcloud.net:8443/alvcloudcp/alvuser/alvuser/6/change/?_changelist_filters=groups__id__exact%3D4%26q%3Dpooja" id="143">
+      <title>COR - VER - USA</title>
+    </bookmark>
+    <bookmark href="https://api-ind.cornelius.ver.alvcloud.net:8443/swagger/" id="144">
+      <title>COR - IND</title>
+    </bookmark>
+    <bookmark href="https://results-gbr.cornelius.ver.alvcloud.net/" id="145">
+      <title>Alveo Vista - UK - Veri</title>
+    </bookmark>
+    <bookmark href="https://discord.com/developers/applications/" id="146">
+      <title>Discord Developer Portal — My Applications</title>
+    </bookmark>
+    <bookmark href="https://api.platypus.ver.alvcloud.net:8443/alvcloudcp/login/?next=/alvcloudcp/" id="147">
+      <title>Platypus - VER</title>
+    </bookmark>
+    <bookmark href="https://api.platypus.dev.alvcloud.net:8443/alvcloudcp/login/?next=/alvcloudcp/" id="201">
+      <title>Platypus - DEV</title>
+    </bookmark>
+    <bookmark href="https://api-emea.sense.dev.alvcloud.net:8443/alvcloudcp/" id="202">
+      <title>SENSE - emea - dev</title>
+    </bookmark>
+    <bookmark href="https://api-emea.sense.dev.alvcloud.net:8443/swagger/" id="203">
+      <title>SENSE - emea - DEV - swagger</title>
+    </bookmark>
+    <bookmark href="https://api-emea.sense.ver.alvcloud.net:8443/alvcloudcp/" id="204">
+      <title>SENSE - EMEA - VER</title>
+    </bookmark>
+    <bookmark href="https://api-emea.sense.stg.alvcloud.net:8443/alvcloudcp/" id="205">
+      <title>SENSE - EMEA - STG</title>
+    </bookmark>
+    <bookmark href="https://api-apac.sense.dev.alvcloud.net:8443/alvcloudcp/" id="206">
+      <title>SENSE - APAC - DEV</title>
+    </bookmark>
+    <bookmark href="https://api.cornelius-sns-dev.ue2.alvcloud.net:8443/alvcloudcp/" id="207">
+      <title>SENSE - DEV - USA</title>
+    </bookmark>
+    <bookmark href="https://api.cornelius-sns-dev.ue2.alvcloud.net:8443/alvcloudcp/email_confirmation_code/" id="208">
+      <title>SENSE - USA - DEV</title>
+    </bookmark>
+  </folder>
+  <bookmark href="https://build-your-own-x.vercel.app/" id="21">
+    <title></title>
+  </bookmark>
+  <bookmark href="https://wikiroulette.co/" id="22">
+    <title></title>
+  </bookmark>
+  <bookmark href="https://pythontutor.com/python-compiler.html#mode=edit" id="23">
+    <title></title>
+  </bookmark>
+  <bookmark href="https://www.online-python.com/" id="24">
+    <title></title>
+  </bookmark>
+  <bookmark href="https://www.onlinegdb.com/online_python_debugger" id="25">
+    <title></title>
+  </bookmark>
+  <bookmark href="https://jsbin.com/?html,output" id="26">
+    <title>jsbin</title>
+  </bookmark>
+  <bookmark href="https://www.youtube.com/" id="27">
+    <title></title>
+  </bookmark>
+  <bookmark href="https://www.perplexity.ai/" id="111">
+    <title></title>
+  </bookmark>
+  <bookmark href="https://dev.to/" id="112">
+    <title></title>
+  </bookmark>
+  <bookmark href="https://jwt.io/" id="113">
+    <title></title>
+  </bookmark>
+  <bookmark href="https://fast.com/" id="114">
+    <title></title>
+  </bookmark>
+  <bookmark href="https://home.atlassian.com/o/3324ce45-4729-477a-983d-598bcf4a4536/chat?cloudId=ed049fd5-093c-4767-ac7e-4a4c8b967f20&amp;rovoChatCloudId=ed049fd5-093c-4767-ac7e-4a4c8b967f20&amp;rovoChatPathway=chat&amp;rovoChatConversationId=undefined" id="115">
+    <title>Rovo</title>
+  </bookmark>
+  <bookmark href="https://www.nextwork.org/" id="116">
+    <title>Next</title>
+  </bookmark>
+  <bookmark href="https://news.ycombinator.com/" id="117">
+    <title>Y</title>
+  </bookmark>
+  <bookmark href="https://learn.codeanddebug.in/" id="175">
+    <title></title>
+  </bookmark>
+  <bookmark href="https://indus.sarvam.ai/" id="176">
+    <title></title>
+  </bookmark>
+  <bookmark href="https://roadmap.sh/" id="177">
+    <title></title>
+  </bookmark>
+  <bookmark href="https://vim-adventures.com/" id="178">
+    <title></title>
+  </bookmark>
+  <bookmark href="https://interactivelab.io/" id="179">
+    <title></title>
+  </bookmark>
+  <bookmark href="https://javalab.org/en/" id="180">
+    <title></title>
+  </bookmark>
+</folder>
+<folder id="2">
+  <title>Other Bookmarks</title>
+  <folder id="8">
+    <title>JOBS</title>
+    <bookmark href="https://careers.gehealthcare.com/global/en/job/R4036386/System-Engineer-CT" id="29">
+      <title>System Engineer - CT in Bengaluru, Karnātaka, India, 560066 | Engineering / Technology at GE HealthCare</title>
+    </bookmark>
+  </folder>
+  <bookmark href="https://www.youtube.com/playlist?list=PLFr_jkwUp0hhm1lR1TSdgESOfoyLQR3t2" id="9">
+    <title>Mahabharat all episode (BR Chopra) - YouTube</title>
+  </bookmark>
+  <bookmark href="https://www.primevideo.com/region/eu/storefront/ref=atv_hm_hom_c_9zZ8D2_hom" id="10">
+    <title></title>
+  </bookmark>
+  <bookmark href="https://www.youtube.com/watch?v=ptxJDBfO42w" id="11">
+    <title>Nilesh Nilkanth Oak Returns: UNTOLD Realities Of Mahabharat, Ramayana &amp; Lost History | TRS 404 - YouTube</title>
+  </bookmark>
+  <bookmark href="https://www.youtube.com/watch?v=LHLaP7g1SaA" id="12">
+    <title>MINDBLOWING - Modern Tools That Decode Mahabharata &amp; Ramayana | Nilesh Nilkanth Oak | TRS393 - YouTube</title>
+  </bookmark>
+  <bookmark href="https://123moviesofficia.com/home/" id="13">
+    <title>123Movies Watch Free Movies123 Online 123 Movies</title>
+  </bookmark>
+  <bookmark href="https://alveotechnologies.atlassian.net/wiki/spaces/WIKI/pages/edit-v2/2151186537" id="14">
+    <title>Edit - Iris/Juniper Migration Database Changes - Alveo Technical Wiki - Confluence</title>
+  </bookmark>
+  <bookmark href="https://alphatron.tv/" id="15">
+    <title>Fmovies - Watch Movies Free HD Online - HD Series &amp; TV Shows</title>
+  </bookmark>
+  <bookmark href="https://www.youtube.com/playlist?list=PLXw_RmoYWHcPKxRFg-JAyafqvSpmXlgK2" id="16">
+    <title>Hajime no ippo (eng sub) - YouTube</title>
+  </bookmark>
+  <bookmark href="https://net11.cc/home" id="17">
+    <title>Home - NetMirror</title>
+  </bookmark>
+  <bookmark href="https://zinkmovies.work/" id="102">
+    <title>Download | Any Movies | Any WebSeries | TV Shows Free Of Cost From ZinkMovies Download Highest Quality 720p 1080p 1440p 2K 2160p 4K UHD BluRay REMUX SDR HDR10 DV 60FPS 3 IMAX Movies And TV Series Note : We Are Not Providing Quantity We Are Providing Qualitys 🔥 - Free Download Movies | 480p | 720p | 1080p | 2160p | 4K | 1080p Remux | 2160p HDR10 DV |</title>
+  </bookmark>
+  <bookmark href="https://www.youtube.com/watch?v=SzOTIxHQvwI" id="103">
+    <title>उद्याचे तुम्ही! Udyache Tumhi Part - 1 | Sankarshan Karhade | K. K. Wagh College of Pharmacy - YouTube</title>
+  </bookmark>
+  <bookmark href="https://www.youtube.com/watch?v=Z1sRydO6I-o" id="104">
+    <title>नाव काय तुझं ?l Naav Kay Tuze ?l Cast: Umesh Kamat l Neha Naik l Payal Pande l Dir: Bansidhar Kinkar - YouTube</title>
+  </bookmark>
+  <bookmark href="https://www.youtube.com/watch?v=6GiaEpyZfYM" id="105">
+    <title>BEST UPCOMING MOVIES 2025 (Trailers) - YouTube</title>
+  </bookmark>
+  <folder id="106">
+    <title>trip</title>
+    <bookmark href="https://www.tripadvisor.in/Hotel_Review-g12676603-d13448965-Reviews-SaffronStays_Villa_270_Dapoli-Harnai_Ratnagiri_District_Maharashtra.html" id="118">
+      <title>SAFFRONSTAYS VILLA 270°, DAPOLI (Harnai) - Villa Reviews, Photos, Rate Comparison - Tripadvisor</title>
+    </bookmark>
+    <bookmark href="https://www.marriott.com/reservation/rateListMenu.mi?dclid=CKiwj9S6pYsDFYRbnQkdCzk6qA" id="119">
+      <title>Marriott Find &amp; Reserve - Choose Dates, Rooms &amp; Rates</title>
+    </bookmark>
+  </folder>
+  <bookmark href="https://freemovies.homes/" id="107">
+    <title>Free Movies Center</title>
+  </bookmark>
+  <bookmark href="https://movieswatch.store/bmovies/" id="108">
+    <title>Bmovies - Watch Movies Online Free | Latest Movies &amp; TV Shows</title>
+  </bookmark>
+  <folder id="109">
+    <title>podcast</title>
+    <bookmark href="https://www.youtube.com/watch?v=2ExkYOG_21U" id="120">
+      <title>Mahabharat K baad Aaj bhi Zinda hai Ashwathama😱Chiranjeevi of Mahabharat ft.Mini Bhardwaj | Realhit - YouTube</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/watch?v=ZXtVvroop_U" id="121">
+      <title>8 Insane AI Agent Use Cases in N8N! (automate anything) - YouTube</title>
+    </bookmark>
+  </folder>
+  <bookmark href="https://hurawatchtv.tv/home" id="110">
+    <title>HuraWatch - Watch Free HD Movies Online | Series &amp; TV Shows</title>
+  </bookmark>
+  <bookmark href="https://alveotechnologies.atlassian.net/jira/software/c/projects/MDT/boards/62?assignee=712020%3A602475ab-e9ab-41a3-9206-e5af25df762c" id="168">
+    <title>SW Sprint 79 - MDT board - Scrum Board - Alveo Technologies Jira Site</title>
+  </bookmark>
+  <bookmark href="https://www.interviewcoder.co/?fpr=namanh" id="169">
+    <title>Interview Coder - AI Assistant for Technical Interviews</title>
+  </bookmark>
+  <bookmark href="https://www.youtube.com/channel/UCV3BHFzuyzFAbdDF9vAc0nQ" id="170">
+    <title>Sandeep Khare - Topic - YouTube</title>
+  </bookmark>
+  <bookmark href="https://zxcstream.com/" id="171">
+    <title>STREAM</title>
+  </bookmark>
+  <bookmark href="https://app.moveme.tv/" id="172">
+    <title>moveme.tv</title>
+  </bookmark>
+  <folder id="173">
+    <title>shopping</title>
+    <bookmark href="https://www.dailyobjects.com/dailyobjects-black-frosted-clear-case-cover-for-nothing-phone-1/dp?f=pid~BLK-FRSTD-CLR-NT-PHN1&amp;s=selected~Color" id="181">
+      <title>DailyObjects Black Frosted Clear Case Cover For Nothing Phone 1 | Black - Nothing Phone 1 Covers &amp; Cases Online in India</title>
+    </bookmark>
+    <bookmark href="https://www.croma.com/sony-float-run-wioe610-bone-conduction-bluetooth-headset-ipx4-water-resistant-10-hours-playback-black-/p/303907" id="182">
+      <title>Buy SONY Float Run WIOE610 Bone Conduction Bluetooth Headset (IPX4 Water Resistant, 10 Hours Playback, Black) Online - Croma</title>
+    </bookmark>
+    <bookmark href="https://www.vijaysales.com/p/229507/apple-ipad-air-2024-128gb-wifi-11-inch-28-22-cm-space-grey-muwc3hn-a" id="183">
+      <title>Buy Apple Ipad Air 128GB Storage Wifi in Space Grey | Vijay Sales</title>
+    </bookmark>
+    <bookmark href="https://lostmybuds.com/products/cmf-by-nothing-ear-stick-replacement-left-right-earbud-charging-case?variant=53425809653944" id="184">
+      <title>CMF by Nothing Ear Stick Replacement Left/Right Earbud &amp; Charging Case – Lost my buds</title>
+    </bookmark>
+  </folder>
+  <bookmark href="https://moviekhhd.biz/" id="174">
+    <title>Moviekh HD | Watch Free Movies Online</title>
+  </bookmark>
+  <bookmark href="https://www.netflix.com/tudum" id="217">
+    <title>Netflix Tudum - Go behind the streams</title>
+  </bookmark>
+  <bookmark href="https://www.cineby.gd/" id="218">
+    <title>Cineby</title>
+  </bookmark>
+  <bookmark href="https://tmovie.tv/" id="219">
+    <title>Tmovie</title>
+  </bookmark>
+  <bookmark href="chrome://net-internals/#dns" id="220">
+    <title>edge://net-internals/#dns</title>
+  </bookmark>
+  <bookmark href="https://watch-v2.autoembed.app/" id="221">
+    <title>Auto embed - Watch Movies &amp; TV Shows HD Online Free | Auto embed</title>
+  </bookmark>
+  <bookmark href="https://hianime.ng/home/" id="222">
+    <title>HiAnime - Watch Anime online with Sub and Dub Free</title>
+  </bookmark>
+  <bookmark href="https://cinegram.tv/home" id="223">
+    <title>Cinegram - Stream HD Movies and Series FREE</title>
+  </bookmark>
+  <bookmark href="https://nxsha.space/" id="242">
+    <title>Nxsha - Watch Movies, TV Shows &amp; Anime Free</title>
+  </bookmark>
+  <bookmark href="https://www.youtube.com/watch?v=YP6UkBCO3MA" id="243">
+    <title>Mera Naam Joker Full Movie | Raj Kapoor&apos;s Masterpiece - हँसी के पीछे छुपा दर्द 🤡 | Classic Cult Film - YouTube</title>
+  </bookmark>
+  <bookmark href="https://celebjihad.com/beate-muska/beate-muska-nude-photos-collection" id="244">
+    <title>Beate Muska Nude Photos Collection</title>
+  </bookmark>
+  <bookmark href="https://mahalakshmicalendar.com/" id="245">
+    <title>Mahalakshmi Calendar 2026 - Marathi Calendar 2026 PDF Free Download - Mahalakshmi Calendar</title>
+  </bookmark>
+  <bookmark href="https://www.movy.sx/movie/37748" id="246">
+    <title>800 Bullets | Movy</title>
+  </bookmark>
+  <bookmark href="https://movienova.sc/" id="247">
+    <title>MovieNova</title>
+  </bookmark>
+  <bookmark href="https://www.imdb.com/list/ls567152228/" id="248">
+    <title>films</title>
+  </bookmark>
+</folder>
+<folder id="1">
+  <title>Workspaces</title>
+  <folder id="4">
+    <title>AI</title>
+  </folder>
+  <folder id="5">
+    <title>Cloud Automation</title>
+  </folder>
+  <folder id="6">
+    <title>AWS</title>
+    <bookmark href="https://www.youtube.com/watch?v=MxemozHPwp0&amp;t=8s" id="28">
+      <title>AWS Beginners Challenge (DAY #1) | Host a Website on Amazon S3 | Step by Step Project Demo - YouTube</title>
+    </bookmark>
+  </folder>
+  <folder id="7">
+    <title>Django</title>
+  </folder>
+</folder>
+</xbel>
