@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :693: for Floccus bookmark sync browser extension -->
+<!--- highestId :694: for Floccus bookmark sync browser extension -->
 
 <folder id="3">
   <title>Bookmarks Bar</title>
@@ -1911,6 +1911,9 @@
     <title></title>
   </bookmark>
   <bookmark href="https://javalab.org/en/" id="180">
+    <title></title>
+  </bookmark>
+  <bookmark href="http://192.168.0.220:3000/" id="694">
     <title></title>
   </bookmark>
 </folder>
