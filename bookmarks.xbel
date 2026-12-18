@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :697: for Floccus bookmark sync browser extension -->
+<!--- highestId :698: for Floccus bookmark sync browser extension -->
 
 <folder id="3">
   <title>Bookmarks Bar</title>
@@ -1703,6 +1703,9 @@
       </bookmark>
       <bookmark href="https://github.com/JohnnyVizz/claude-kit/tree/main/plugins/savvy-progress" id="697">
         <title>claude-kit/plugins/savvy-progress at main · JohnnyVizz/claude-kit</title>
+      </bookmark>
+      <bookmark href="https://github.com/gradiated/grad" id="698">
+        <title>Gradiated/grad: Open-source post-training stack for developers. Train, evaluate and ship task-specific models.</title>
       </bookmark>
     </folder>
     <bookmark href="https://www.commontools.org/" id="313">
