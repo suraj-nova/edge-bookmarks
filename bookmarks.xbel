@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :700: for Floccus bookmark sync browser extension -->
+<!--- highestId :701: for Floccus bookmark sync browser extension -->
 
 <folder id="3">
   <title>Bookmarks Bar</title>
@@ -1712,6 +1712,9 @@
       </bookmark>
       <bookmark href="https://github.com/walidboulanouar/freefall/tree/main" id="700">
         <title>walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</title>
+      </bookmark>
+      <bookmark href="https://github.com/erkamyaman/rust-anything" id="701">
+        <title>erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.</title>
       </bookmark>
     </folder>
     <bookmark href="https://www.commontools.org/" id="313">
