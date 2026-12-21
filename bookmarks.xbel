@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :701: for Floccus bookmark sync browser extension -->
+<!--- highestId :702: for Floccus bookmark sync browser extension -->
 
 <folder id="3">
   <title>Bookmarks Bar</title>
@@ -1864,7 +1864,7 @@
     <bookmark href="https://api-emea.sense.stg.alvcloud.net:8443/alvcloudcp/" id="205">
       <title>SENSE - EMEA - STG</title>
     </bookmark>
-    <bookmark href="https://api-apac.sense.dev.alvcloud.net:8443/alvcloudcp/" id="206">
+    <bookmark href="https://admin-apac.sense.dev.alvcloud.net:8443/alvcloudcp/" id="702">
       <title>SENSE - APAC - DEV</title>
     </bookmark>
     <bookmark href="https://api.cornelius-sns-dev.ue2.alvcloud.net:8443/alvcloudcp/" id="207">
