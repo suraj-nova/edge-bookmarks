@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :703: for Floccus bookmark sync browser extension -->
+<!--- highestId :704: for Floccus bookmark sync browser extension -->
 
 <folder id="3">
   <title>Bookmarks Bar</title>
@@ -1718,6 +1718,9 @@
       </bookmark>
       <bookmark href="https://github.com/erkamyaman/rust-anything" id="701">
         <title>erkamyaman/rust-anything: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.</title>
+      </bookmark>
+      <bookmark href="https://github.com/kju4q/q-agent-harness/blob/main/docs/seven-harness-mistakes.md?mcp_token=eyJwaWQiOjQxMjQzNDYsInNpZCI6ODIwMzIxMjMwLCJheCI6IjFmZGQ1ZjYyYTJkMGJhY2VkNGU1MDliMjY3YjM4ODg3IiwidHMiOjE3OTgwMTYxMDYsImV4cCI6MTgwMDQzNTMwNn0.2McG1L4RuxE9VEd_LmvUAFkButu8ViJh2uuoPDQ74l8" id="704">
+        <title>q-agent-harness/docs/seven-harness-mistakes.md at main · kju4q/q-agent-harness</title>
       </bookmark>
     </folder>
     <bookmark href="https://www.commontools.org/" id="313">
